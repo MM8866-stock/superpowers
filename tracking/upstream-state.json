@@ -57,6 +57,19 @@
       "kind": "issue",
       "labels": [
         "enhancement",
+        "skill:subagent-driven-development",
+        "skill:test-driven-development"
+      ],
+      "number": 2092,
+      "state": "open",
+      "title": "test-driven-development: a test whose arrange step silently fails passes every gate (mental mutation check, optional SDD red evidence)",
+      "updated_at": "2026-11-28T12:28:59Z",
+      "url": "https://github.com/obra/superpowers/issues/2092"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
         "skill:brainstorming"
       ],
       "number": 2129,
@@ -77,21 +90,6 @@
       "title": "feat: add DeepSeek Harness (dsh) support",
       "updated_at": "2026-11-25T11:00:19Z",
       "url": "https://github.com/obra/superpowers/pull/2144"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "issue-template-rules-ignored",
-        "skill:finishing-a-development-branch",
-        "skill:subagent-driven-development",
-        "skill:using-git-worktrees"
-      ],
-      "number": 2207,
-      "state": "open",
-      "title": "`finishing-a-development-branch` can silently delete an SDD workspace: ignored files don't make a worktree dirty",
-      "updated_at": "2026-11-10T21:19:37Z",
-      "url": "https://github.com/obra/superpowers/issues/2207"
     },
     {
       "kind": "issue",
@@ -238,6 +236,19 @@
       "url": "https://github.com/obra/superpowers/pull/2543"
     },
     {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "skill:executing-plans",
+        "skill:test-driven-development"
+      ],
+      "number": 2546,
+      "state": "open",
+      "title": "test-driven-development / executing-plans: \"batch the test and the code to save a turn\" is missing from the rationalization table, and fix-pass ledger lines don't require RED output",
+      "updated_at": "2026-11-28T12:28:57Z",
+      "url": "https://github.com/obra/superpowers/issues/2546"
+    },
+    {
       "kind": "pull_request",
       "labels": [
         "antigravity",
@@ -356,7 +367,7 @@
       "number": 2660,
       "state": "open",
       "title": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code)",
-      "updated_at": "2026-11-22T08:37:01Z",
+      "updated_at": "2026-11-28T13:28:26Z",
       "url": "https://github.com/obra/superpowers/issues/2660"
     },
     {
@@ -384,17 +395,6 @@
       "title": "subagent-driven-development: a third exit for review findings — fold into the next task when it touches the same files anyway",
       "updated_at": "2026-11-10T21:20:17Z",
       "url": "https://github.com/obra/superpowers/issues/2675"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "new-harness"
-      ],
-      "number": 2682,
-      "state": "open",
-      "title": "Cline (VS Code extension): supported installation method / plans for support?",
-      "updated_at": "2026-11-10T16:37:39Z",
-      "url": "https://github.com/obra/superpowers/issues/2682"
     },
     {
       "kind": "issue",
@@ -621,7 +621,7 @@
       "number": 2740,
       "state": "open",
       "title": "docs(code-review): remove stale per-task SDD trigger and align review placeholders",
-      "updated_at": "2026-11-26T10:31:26Z",
+      "updated_at": "2026-11-28T11:05:03Z",
       "url": "https://github.com/obra/superpowers/pull/2740"
     },
     {
@@ -706,17 +706,8 @@
       "number": 2754,
       "state": "open",
       "title": "fix(requesting-code-review): avoid defaulting BASE to HEAD~1",
-      "updated_at": "2026-11-27T14:53:20Z",
+      "updated_at": "2026-11-29T02:42:53Z",
       "url": "https://github.com/obra/superpowers/pull/2754"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2755,
-      "state": "open",
-      "title": "fix(pi): stabilize bootstrap message timestamp for prompt caching",
-      "updated_at": "2026-11-28T02:56:59Z",
-      "url": "https://github.com/obra/superpowers/pull/2755"
     },
     {
       "kind": "pull_request",
@@ -726,6 +717,17 @@
       "title": "Tune brainstorming to be less annoying (#2530)",
       "updated_at": "2026-11-28T07:26:40Z",
       "url": "https://github.com/obra/superpowers/pull/2756"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement"
+      ],
+      "number": 2758,
+      "state": "open",
+      "title": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope",
+      "updated_at": "2026-11-29T07:02:02Z",
+      "url": "https://github.com/obra/superpowers/issues/2758"
     }
   ],
   "schema_version": 1,
