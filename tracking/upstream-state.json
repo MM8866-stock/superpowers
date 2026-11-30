@@ -118,22 +118,6 @@
       "url": "https://github.com/obra/superpowers/issues/2285"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "issue-template-rules-ignored",
-        "needs-repro-case",
-        "skill:executing-plans",
-        "skill:subagent-driven-development",
-        "windows"
-      ],
-      "number": 2307,
-      "state": "open",
-      "title": "SDD helper scripts prompt for an app on Windows when invoked from PowerShell",
-      "updated_at": "2026-11-10T21:19:41Z",
-      "url": "https://github.com/obra/superpowers/issues/2307"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -149,13 +133,26 @@
     {
       "kind": "pull_request",
       "labels": [
+        "enhancement",
+        "skill:requesting-code-review",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2358,
+      "state": "open",
+      "title": "fix(sdd): stop the controller's context growing without bound",
+      "updated_at": "2026-11-29T11:42:57Z",
+      "url": "https://github.com/obra/superpowers/pull/2358"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
         "bug",
         "skill:subagent-driven-development"
       ],
       "number": 2359,
       "state": "open",
       "title": "fix(sdd): stop task-brief leaking trailing plan sections",
-      "updated_at": "2026-11-12T08:12:09Z",
+      "updated_at": "2026-11-29T11:07:45Z",
       "url": "https://github.com/obra/superpowers/pull/2359"
     },
     {
@@ -166,7 +163,7 @@
       "number": 2387,
       "state": "open",
       "title": "docs(porting): cover asking your human partner a question",
-      "updated_at": "2026-11-17T17:24:30Z",
+      "updated_at": "2026-11-29T11:07:42Z",
       "url": "https://github.com/obra/superpowers/pull/2387"
     },
     {
@@ -273,20 +270,6 @@
       "title": "feat(hermes): re-inject bootstrap after compaction via post_compaction hook",
       "updated_at": "2026-11-11T05:47:15Z",
       "url": "https://github.com/obra/superpowers/pull/2586"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "issue-template-rules-ignored",
-        "needs-repro-case",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
-      ],
-      "number": 2587,
-      "state": "open",
-      "title": "writing-plans / subagent-driven-development: plans fix the type model task by task, so structural problems surface only at the broad review (Claude Code)",
-      "updated_at": "2026-11-10T21:19:48Z",
-      "url": "https://github.com/obra/superpowers/issues/2587"
     },
     {
       "kind": "issue",
@@ -728,6 +711,15 @@
       "title": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope",
       "updated_at": "2026-11-29T07:02:02Z",
       "url": "https://github.com/obra/superpowers/issues/2758"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2759,
+      "state": "open",
+      "title": "fix(pi): reasoning blocks are invalidated when superpowers inserts its instructions using the context hook",
+      "updated_at": "2026-11-29T23:47:41Z",
+      "url": "https://github.com/obra/superpowers/pull/2759"
     }
   ],
   "schema_version": 1,
