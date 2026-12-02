@@ -106,18 +106,6 @@
       "url": "https://github.com/obra/superpowers/issues/2260"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "issue-template-rules-ignored",
-        "skill:writing-plans"
-      ],
-      "number": 2285,
-      "state": "open",
-      "title": "writing-plans: expected values in verification steps are asserted, not produced — and can be contradicted by the plan's own text",
-      "updated_at": "2026-11-10T21:20:20Z",
-      "url": "https://github.com/obra/superpowers/issues/2285"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -176,20 +164,6 @@
       "title": "Master tracking ticket for configurability",
       "updated_at": "2026-11-22T07:57:00Z",
       "url": "https://github.com/obra/superpowers/issues/2398"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "skill:executing-plans",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
-      ],
-      "number": 2493,
-      "state": "open",
-      "title": "task-brief / dispatch: the plan's Global Constraints and Review Focus never reach the implementer, although the plan template says they apply to every task",
-      "updated_at": "2026-11-10T21:20:09Z",
-      "url": "https://github.com/obra/superpowers/issues/2493"
     },
     {
       "kind": "issue",
@@ -352,32 +326,6 @@
       "title": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code)",
       "updated_at": "2026-11-28T13:28:26Z",
       "url": "https://github.com/obra/superpowers/issues/2660"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "issue-template-rules-ignored",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2673,
-      "state": "open",
-      "title": "subagent-driven-development: when the brief contains full code, check the transcription mechanically (lines, order, completeness, bytes) instead of trusting report and review",
-      "updated_at": "2026-11-10T21:20:05Z",
-      "url": "https://github.com/obra/superpowers/issues/2673"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "issue-template-rules-ignored",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2675,
-      "state": "open",
-      "title": "subagent-driven-development: a third exit for review findings — fold into the next task when it touches the same files anyway",
-      "updated_at": "2026-11-10T21:20:17Z",
-      "url": "https://github.com/obra/superpowers/issues/2675"
     },
     {
       "kind": "issue",
@@ -720,6 +668,24 @@
       "title": "fix(pi): reasoning blocks are invalidated when superpowers inserts its instructions using the context hook",
       "updated_at": "2026-11-30T11:04:49Z",
       "url": "https://github.com/obra/superpowers/pull/2759"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2762,
+      "state": "open",
+      "title": "Keep external diff formatters out of review packages",
+      "updated_at": "2026-12-01T17:19:24Z",
+      "url": "https://github.com/obra/superpowers/pull/2762"
+    },
+    {
+      "kind": "issue",
+      "labels": [],
+      "number": 2765,
+      "state": "open",
+      "title": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected)",
+      "updated_at": "2026-12-02T19:01:04Z",
+      "url": "https://github.com/obra/superpowers/issues/2765"
     }
   ],
   "schema_version": 1,
