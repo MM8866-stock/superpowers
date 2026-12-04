@@ -109,19 +109,6 @@
       "kind": "pull_request",
       "labels": [
         "enhancement",
-        "new-harness",
-        "skill:using-superpowers"
-      ],
-      "number": 2347,
-      "state": "open",
-      "title": "feat(openclaw): add native Superpowers bootstrap",
-      "updated_at": "2026-11-11T06:40:40Z",
-      "url": "https://github.com/obra/superpowers/pull/2347"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "enhancement",
         "skill:requesting-code-review",
         "skill:subagent-driven-development"
       ],
@@ -263,43 +250,6 @@
       "url": "https://github.com/obra/superpowers/issues/2612"
     },
     {
-      "kind": "pull_request",
-      "labels": [
-        "no-obvious-human-review",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2621,
-      "state": "open",
-      "title": "fix(sdd): sdd-workspace fails fast on unusable workspaces, never spins",
-      "updated_at": "2026-11-11T05:50:23Z",
-      "url": "https://github.com/obra/superpowers/pull/2621"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "no-obvious-human-review",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2622,
-      "state": "open",
-      "title": "fix(sdd): review-package rejects non-commit revisions with a clean error",
-      "updated_at": "2026-11-11T05:46:46Z",
-      "url": "https://github.com/obra/superpowers/pull/2622"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "new-harness",
-        "no-obvious-human-review",
-        "pr-template-rules-ignored"
-      ],
-      "number": 2627,
-      "state": "open",
-      "title": "feat: add native Kilo Code integration",
-      "updated_at": "2026-11-11T05:46:10Z",
-      "url": "https://github.com/obra/superpowers/pull/2627"
-    },
-    {
       "kind": "issue",
       "labels": [
         "enhancement",
@@ -335,15 +285,6 @@
       "title": "subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with very long lines",
       "updated_at": "2026-11-11T14:01:06Z",
       "url": "https://github.com/obra/superpowers/issues/2683"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2684,
-      "state": "open",
-      "title": "fix: emphasize invoking all applicable skills",
-      "updated_at": "2026-11-11T05:45:20Z",
-      "url": "https://github.com/obra/superpowers/pull/2684"
     },
     {
       "kind": "issue",
@@ -675,7 +616,7 @@
       "number": 2762,
       "state": "open",
       "title": "Keep external diff formatters out of review packages",
-      "updated_at": "2026-12-01T17:19:24Z",
+      "updated_at": "2026-12-03T11:09:57Z",
       "url": "https://github.com/obra/superpowers/pull/2762"
     },
     {
@@ -684,8 +625,44 @@
       "number": 2765,
       "state": "open",
       "title": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected)",
-      "updated_at": "2026-12-02T19:01:04Z",
+      "updated_at": "2026-12-03T17:16:44Z",
       "url": "https://github.com/obra/superpowers/issues/2765"
+    },
+    {
+      "kind": "issue",
+      "labels": [],
+      "number": 2768,
+      "state": "open",
+      "title": "writing-plans: plan header hard-codes \"subagent-driven-development (recommended)\", contradicting the per-plan recommendation in the handoff",
+      "updated_at": "2026-12-03T07:40:54Z",
+      "url": "https://github.com/obra/superpowers/issues/2768"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2769,
+      "state": "open",
+      "title": "fix(writing-plans): blank line between paragraphs and bullet lists in plan template",
+      "updated_at": "2026-12-03T11:10:01Z",
+      "url": "https://github.com/obra/superpowers/pull/2769"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2770,
+      "state": "open",
+      "title": "fix(brainstorming): keep the companion's project files out of git",
+      "updated_at": "2026-12-03T12:19:42Z",
+      "url": "https://github.com/obra/superpowers/pull/2770"
+    },
+    {
+      "kind": "issue",
+      "labels": [],
+      "number": 2771,
+      "state": "open",
+      "title": "writing-plans: Self-Review never asks the planner to run the check commands the plan names",
+      "updated_at": "2026-12-03T19:44:49Z",
+      "url": "https://github.com/obra/superpowers/issues/2771"
     }
   ],
   "schema_version": 1,
