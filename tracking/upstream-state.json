@@ -180,20 +180,6 @@
       "url": "https://github.com/obra/superpowers/pull/2542"
     },
     {
-      "kind": "pull_request",
-      "labels": [
-        "needs-rebase-to-dev-branch",
-        "pr-template-rules-ignored",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
-      ],
-      "number": 2543,
-      "state": "open",
-      "title": "fix(task-brief): diagnose translated Task headings",
-      "updated_at": "2026-11-11T13:53:45Z",
-      "url": "https://github.com/obra/superpowers/pull/2543"
-    },
-    {
       "kind": "issue",
       "labels": [
         "enhancement",
@@ -205,20 +191,6 @@
       "title": "test-driven-development / executing-plans: \"batch the test and the code to save a turn\" is missing from the rationalization table, and fix-pass ledger lines don't require RED output",
       "updated_at": "2026-11-28T12:28:57Z",
       "url": "https://github.com/obra/superpowers/issues/2546"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "antigravity",
-        "documentation",
-        "needs-rebase-to-dev-branch",
-        "skill:using-superpowers"
-      ],
-      "number": 2547,
-      "state": "open",
-      "title": "docs(antigravity): document send_message fix rounds, reactive wakeup, and ArtifactMetadata schema",
-      "updated_at": "2026-11-11T13:53:39Z",
-      "url": "https://github.com/obra/superpowers/pull/2547"
     },
     {
       "kind": "pull_request",
@@ -285,6 +257,15 @@
       "title": "subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with very long lines",
       "updated_at": "2026-11-11T14:01:06Z",
       "url": "https://github.com/obra/superpowers/issues/2683"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2684,
+      "state": "open",
+      "title": "fix: emphasize invoking all applicable skills",
+      "updated_at": "2026-12-06T11:06:15Z",
+      "url": "https://github.com/obra/superpowers/pull/2684"
     },
     {
       "kind": "issue",
@@ -365,7 +346,7 @@
       "number": 2698,
       "state": "open",
       "title": "Fix dead skill references and cross-skill boundaries across nine skills and their reference files",
-      "updated_at": "2026-11-14T03:47:11Z",
+      "updated_at": "2026-12-06T11:06:18Z",
       "url": "https://github.com/obra/superpowers/pull/2698"
     },
     {
@@ -569,7 +550,7 @@
       "number": 2753,
       "state": "open",
       "title": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes",
-      "updated_at": "2026-11-27T07:37:42Z",
+      "updated_at": "2026-12-06T12:08:17Z",
       "url": "https://github.com/obra/superpowers/issues/2753"
     },
     {
@@ -663,6 +644,15 @@
       "title": "writing-plans: Self-Review never asks the planner to run the check commands the plan names",
       "updated_at": "2026-12-03T19:44:49Z",
       "url": "https://github.com/obra/superpowers/issues/2771"
+    },
+    {
+      "kind": "issue",
+      "labels": [],
+      "number": 2772,
+      "state": "open",
+      "title": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents",
+      "updated_at": "2026-12-06T18:57:47Z",
+      "url": "https://github.com/obra/superpowers/issues/2772"
     }
   ],
   "schema_version": 1,
