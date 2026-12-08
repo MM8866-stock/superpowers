@@ -14,6 +14,10 @@
       "status": "modified"
     },
     {
+      "filename": "skills/using-superpowers/references/codex-tools.md",
+      "status": "modified"
+    },
+    {
       "filename": "tests/codex/test-marketplace-manifest.sh",
       "status": "modified"
     },
@@ -153,6 +157,19 @@
       "url": "https://github.com/obra/superpowers/issues/2398"
     },
     {
+      "kind": "pull_request",
+      "labels": [
+        "skill:brainstorming",
+        "skill:dispatching-parallel-agents",
+        "skill:requesting-code-review"
+      ],
+      "number": 2400,
+      "state": "open",
+      "title": "Require an explicit model on subagent dispatches outside SDD (from #2193, needs evals)",
+      "updated_at": "2026-12-07T16:30:59Z",
+      "url": "https://github.com/obra/superpowers/pull/2400"
+    },
+    {
       "kind": "issue",
       "labels": [
         "claude-code",
@@ -222,6 +239,57 @@
       "url": "https://github.com/obra/superpowers/issues/2612"
     },
     {
+      "kind": "pull_request",
+      "labels": [
+        "no-obvious-human-review",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2621,
+      "state": "open",
+      "title": "fix(sdd): sdd-workspace fails fast on unusable workspaces, never spins",
+      "updated_at": "2026-12-08T11:08:52Z",
+      "url": "https://github.com/obra/superpowers/pull/2621"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "no-obvious-human-review",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2622,
+      "state": "open",
+      "title": "fix(sdd): review-package rejects non-commit revisions with a clean error",
+      "updated_at": "2026-12-08T11:08:50Z",
+      "url": "https://github.com/obra/superpowers/pull/2622"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "new-harness",
+        "no-obvious-human-review",
+        "pr-template-rules-ignored"
+      ],
+      "number": 2627,
+      "state": "open",
+      "title": "feat: add native Kilo Code integration",
+      "updated_at": "2026-12-07T11:11:03Z",
+      "url": "https://github.com/obra/superpowers/pull/2627"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "skill:dispatching-parallel-agents",
+        "skill:executing-plans",
+        "skill:subagent-driven-development",
+        "skill:systematic-debugging"
+      ],
+      "number": 2632,
+      "state": "open",
+      "title": "perf(skills): cut 1,462 tokens of context per load by dropping trigger-only \"When to Use\" sections",
+      "updated_at": "2026-12-07T11:11:02Z",
+      "url": "https://github.com/obra/superpowers/pull/2632"
+    },
+    {
       "kind": "issue",
       "labels": [
         "enhancement",
@@ -232,6 +300,17 @@
       "title": "subagent-driven-development: task reviewer isn't told to flag a report with no RED evidence",
       "updated_at": "2026-11-11T19:11:43Z",
       "url": "https://github.com/obra/superpowers/issues/2651"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "skill:executing-plans"
+      ],
+      "number": 2652,
+      "state": "open",
+      "title": "fix(executing-plans): invoke task-start and task-done sdd helpers via bash (#2642)",
+      "updated_at": "2026-12-08T11:09:19Z",
+      "url": "https://github.com/obra/superpowers/pull/2652"
     },
     {
       "kind": "issue",
@@ -248,6 +327,15 @@
       "title": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code)",
       "updated_at": "2026-11-28T13:28:26Z",
       "url": "https://github.com/obra/superpowers/issues/2660"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2680,
+      "state": "open",
+      "title": "ci: add tier-1 GitHub Actions workflow for deterministic plugin tests",
+      "updated_at": "2026-12-07T11:10:58Z",
+      "url": "https://github.com/obra/superpowers/pull/2680"
     },
     {
       "kind": "issue",
@@ -446,18 +534,9 @@
       "labels": [],
       "number": 2736,
       "state": "open",
-      "title": "fix(worktrees): guard worktree creation, branch finishing, and executor workspace lifecycle",
-      "updated_at": "2026-11-26T10:50:39Z",
+      "title": "fix(worktrees): guard worktree creation and branch finishing; executors branch off main and export deferred minors",
+      "updated_at": "2026-12-07T21:38:39Z",
       "url": "https://github.com/obra/superpowers/pull/2736"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2738,
-      "state": "open",
-      "title": "fix(brainstorming): scope spec commit, harden companion server, and add choice keyboard a11y",
-      "updated_at": "2026-11-26T10:31:21Z",
-      "url": "https://github.com/obra/superpowers/pull/2738"
     },
     {
       "kind": "pull_request",
@@ -465,34 +544,16 @@
       "number": 2739,
       "state": "open",
       "title": "fix(writing-plans): offer fresh-session handoff and fix task template citations",
-      "updated_at": "2026-11-26T11:09:50Z",
+      "updated_at": "2026-12-07T21:38:43Z",
       "url": "https://github.com/obra/superpowers/pull/2739"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2740,
-      "state": "open",
-      "title": "docs(code-review): remove stale per-task SDD trigger and align review placeholders",
-      "updated_at": "2026-11-28T11:05:03Z",
-      "url": "https://github.com/obra/superpowers/pull/2740"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2742,
-      "state": "open",
-      "title": "fix(writing-skills): handle CRLF and render errors in render-graphs.js and align discovery docs",
-      "updated_at": "2026-11-26T11:09:46Z",
-      "url": "https://github.com/obra/superpowers/pull/2742"
     },
     {
       "kind": "pull_request",
       "labels": [],
       "number": 2743,
       "state": "open",
-      "title": "fix(diagnosing-superpowers): scrub issue comments, remove raw template paths, and guard transcript prompts",
-      "updated_at": "2026-11-26T11:09:56Z",
+      "title": "fix(diagnosing-superpowers): scrub issue and comment drafts, remove raw template paths, and guard transcript readers",
+      "updated_at": "2026-12-07T21:38:49Z",
       "url": "https://github.com/obra/superpowers/pull/2743"
     },
     {
@@ -501,26 +562,8 @@
       "number": 2744,
       "state": "open",
       "title": "fix(sdd,executing-plans): harden workspace claims, task-brief boundaries, review-package, and task-done",
-      "updated_at": "2026-11-26T11:34:31Z",
+      "updated_at": "2026-12-08T00:52:25Z",
       "url": "https://github.com/obra/superpowers/pull/2744"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2745,
-      "state": "open",
-      "title": "fix(adapters): stabilize Pi bootstrap timestamp, fix session-start wording, and align harness tool mappings",
-      "updated_at": "2026-11-26T10:31:35Z",
-      "url": "https://github.com/obra/superpowers/pull/2745"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2746,
-      "state": "open",
-      "title": "docs: add RELEASE-NOTES #2344 erratum, align README and porting guide, and fix lint-shell --help",
-      "updated_at": "2026-11-27T11:05:11Z",
-      "url": "https://github.com/obra/superpowers/pull/2746"
     },
     {
       "kind": "issue",
@@ -657,7 +700,7 @@
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "d4b6d3bea8c8c806b5f5b3e8d567c722c1490925",
+    "dev_sha": "d3fd711d5698dd60d0d36367e72182f7cf49e2e3",
     "release": {
       "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
       "tag": "v7.0.2",
