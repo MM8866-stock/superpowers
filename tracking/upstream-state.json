@@ -14,6 +14,34 @@
       "status": "modified"
     },
     {
+      "filename": "skills/subagent-driven-development/SKILL.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/implementer-prompt.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/references/branch-guard.md",
+      "status": "added"
+    },
+    {
+      "filename": "skills/subagent-driven-development/references/final-review.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/scripts/review-package",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/scripts/sdd-workspace",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/scripts/task-brief",
+      "status": "modified"
+    },
+    {
       "filename": "skills/using-superpowers/references/codex-tools.md",
       "status": "modified"
     },
@@ -195,6 +223,20 @@
       "title": "feat: add native Qoder plugin support",
       "updated_at": "2026-11-11T13:53:50Z",
       "url": "https://github.com/obra/superpowers/pull/2542"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "needs-rebase-to-dev-branch",
+        "pr-template-rules-ignored",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2543,
+      "state": "open",
+      "title": "fix(task-brief): diagnose translated Task headings",
+      "updated_at": "2026-11-11T13:53:45Z",
+      "url": "https://github.com/obra/superpowers/pull/2543"
     },
     {
       "kind": "issue",
@@ -530,42 +572,6 @@
       "url": "https://github.com/obra/superpowers/issues/2726"
     },
     {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2736,
-      "state": "open",
-      "title": "fix(worktrees): guard worktree creation and branch finishing; executors branch off main and export deferred minors",
-      "updated_at": "2026-12-07T21:38:39Z",
-      "url": "https://github.com/obra/superpowers/pull/2736"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2739,
-      "state": "open",
-      "title": "fix(writing-plans): offer fresh-session handoff and fix task template citations",
-      "updated_at": "2026-12-07T21:38:43Z",
-      "url": "https://github.com/obra/superpowers/pull/2739"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2743,
-      "state": "open",
-      "title": "fix(diagnosing-superpowers): scrub issue and comment drafts, remove raw template paths, and guard transcript readers",
-      "updated_at": "2026-12-07T21:38:49Z",
-      "url": "https://github.com/obra/superpowers/pull/2743"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2744,
-      "state": "open",
-      "title": "fix(sdd,executing-plans): harden workspace claims, task-brief boundaries, review-package, and task-done",
-      "updated_at": "2026-12-08T00:52:25Z",
-      "url": "https://github.com/obra/superpowers/pull/2744"
-    },
-    {
       "kind": "issue",
       "labels": [],
       "number": 2750,
@@ -582,7 +588,7 @@
       "number": 2751,
       "state": "open",
       "title": "Feature request: event-driven waiting + parallel dispatch for independent subagent tasks",
-      "updated_at": "2026-12-06T05:03:09Z",
+      "updated_at": "2026-12-08T12:15:58Z",
       "url": "https://github.com/obra/superpowers/issues/2751"
     },
     {
@@ -667,7 +673,7 @@
       "number": 2769,
       "state": "open",
       "title": "fix(writing-plans): blank line between paragraphs and bullet lists in plan template",
-      "updated_at": "2026-12-03T11:10:01Z",
+      "updated_at": "2026-12-09T11:06:28Z",
       "url": "https://github.com/obra/superpowers/pull/2769"
     },
     {
@@ -696,11 +702,20 @@
       "title": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents",
       "updated_at": "2026-12-06T18:57:47Z",
       "url": "https://github.com/obra/superpowers/issues/2772"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2773,
+      "state": "open",
+      "title": "sdd: freeze review inputs and detect mutation by hash",
+      "updated_at": "2026-12-09T11:06:27Z",
+      "url": "https://github.com/obra/superpowers/pull/2773"
     }
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "d3fd711d5698dd60d0d36367e72182f7cf49e2e3",
+    "dev_sha": "8e2d93922f563e916a805ddcea136c11f811c745",
     "release": {
       "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
       "tag": "v7.0.2",
