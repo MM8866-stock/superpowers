@@ -58,6 +58,47 @@
     {
       "kind": "issue",
       "labels": [
+        "enhancement",
+        "kiro",
+        "new-harness"
+      ],
+      "number": 503,
+      "state": "open",
+      "title": "Add Support for Kiro CLI as an AI Provider",
+      "updated_at": "2026-12-09T20:50:39Z",
+      "url": "https://github.com/obra/superpowers/issues/503"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "claude-code",
+        "needs-categorization",
+        "needs-repro-case",
+        "skill:subagent-driven-development"
+      ],
+      "number": 743,
+      "state": "open",
+      "title": "Im seeing slowness in responses since using the skill",
+      "updated_at": "2026-12-09T20:50:41Z",
+      "url": "https://github.com/obra/superpowers/issues/743"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:writing-plans"
+      ],
+      "number": 921,
+      "state": "open",
+      "title": "Iteration skill for post-execution plan refinement",
+      "updated_at": "2026-12-09T20:50:42Z",
+      "url": "https://github.com/obra/superpowers/issues/921"
+    },
+    {
+      "kind": "issue",
+      "labels": [
         "claude-code",
         "codex",
         "enhancement",
@@ -68,6 +109,57 @@
       "title": "SDD has no effort-level dimension: subagents run at session effort regardless of task complexity",
       "updated_at": "2026-11-15T09:15:38Z",
       "url": "https://github.com/obra/superpowers/issues/1747"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "skill:systematic-debugging"
+      ],
+      "number": 1884,
+      "state": "open",
+      "title": "Require upstream search during systematic debugging",
+      "updated_at": "2026-12-09T20:52:19Z",
+      "url": "https://github.com/obra/superpowers/pull/1884"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "skill:subagent-driven-development"
+      ],
+      "number": 1966,
+      "state": "open",
+      "title": "SDD: task reviewer writes its full report to a review file (#1930)",
+      "updated_at": "2026-12-09T20:52:22Z",
+      "url": "https://github.com/obra/superpowers/pull/1966"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "new-harness",
+        "skill:using-superpowers"
+      ],
+      "number": 1975,
+      "state": "open",
+      "title": "Add CodeBuddy harness support",
+      "updated_at": "2026-12-09T20:52:26Z",
+      "url": "https://github.com/obra/superpowers/pull/1975"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "hooks",
+        "new-harness",
+        "skill:using-superpowers"
+      ],
+      "number": 2005,
+      "state": "open",
+      "title": "Add ECA (Editor Code Assistant) harness support",
+      "updated_at": "2026-12-09T20:52:29Z",
+      "url": "https://github.com/obra/superpowers/pull/2005"
     },
     {
       "kind": "issue",
@@ -101,6 +193,47 @@
     {
       "kind": "issue",
       "labels": [
+        "claude-code",
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2096,
+      "state": "open",
+      "title": "subagent-driven-development: \"most capable available model\" for the final review gets under-resolved when the session model is above Opus",
+      "updated_at": "2026-12-09T20:50:45Z",
+      "url": "https://github.com/obra/superpowers/issues/2096"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2097,
+      "state": "open",
+      "title": "fix(sdd): resolve \"most capable available\" to the strict maximum for the final whole-branch review",
+      "updated_at": "2026-12-09T20:52:33Z",
+      "url": "https://github.com/obra/superpowers/pull/2097"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "kiro",
+        "new-harness",
+        "skill-system",
+        "skill:using-superpowers"
+      ],
+      "number": 2126,
+      "state": "open",
+      "title": "feat(kiro): add Kiro v3 support via native custom agent + Agent Skills",
+      "updated_at": "2026-12-09T20:52:37Z",
+      "url": "https://github.com/obra/superpowers/pull/2126"
+    },
+    {
+      "kind": "issue",
+      "labels": [
         "enhancement",
         "skill:brainstorming"
       ],
@@ -124,6 +257,60 @@
       "url": "https://github.com/obra/superpowers/pull/2144"
     },
     {
+      "kind": "pull_request",
+      "labels": [
+        "bug",
+        "hermes",
+        "skill:using-superpowers"
+      ],
+      "number": 2162,
+      "state": "open",
+      "title": "fix(using-superpowers): correct Hermes tool mapping",
+      "updated_at": "2026-12-09T20:52:45Z",
+      "url": "https://github.com/obra/superpowers/pull/2162"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "hooks",
+        "new-harness",
+        "skill:using-superpowers"
+      ],
+      "number": 2200,
+      "state": "open",
+      "title": "Add ZCode harness support",
+      "updated_at": "2026-12-09T20:52:49Z",
+      "url": "https://github.com/obra/superpowers/pull/2200"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "codex",
+        "documentation",
+        "skill:using-superpowers"
+      ],
+      "number": 2205,
+      "state": "open",
+      "title": "fix(codex): derive spawns from live capabilities",
+      "updated_at": "2026-12-09T20:52:52Z",
+      "url": "https://github.com/obra/superpowers/pull/2205"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "skill:executing-plans",
+        "skill:subagent-driven-development",
+        "skill:using-git-worktrees"
+      ],
+      "number": 2228,
+      "state": "open",
+      "title": "Establish a remote-safety boundary in git-workflow skills (#2219)",
+      "updated_at": "2026-12-09T20:52:56Z",
+      "url": "https://github.com/obra/superpowers/pull/2228"
+    },
+    {
       "kind": "issue",
       "labels": [
         "codex",
@@ -136,6 +323,99 @@
       "title": "Codex reference assumes spawn capabilities unavailable in an observed desktop session",
       "updated_at": "2026-11-13T16:17:42Z",
       "url": "https://github.com/obra/superpowers/issues/2260"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "codex",
+        "skill:brainstorming"
+      ],
+      "number": 2263,
+      "state": "open",
+      "title": "fix(brainstorming): a request for context does not close the open question",
+      "updated_at": "2026-12-09T20:53:00Z",
+      "url": "https://github.com/obra/superpowers/pull/2263"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2282,
+      "state": "open",
+      "title": "subagent-driven-development: implementer dispatches are gated on nothing — briefs get referenced unwritten and todo state never updates",
+      "updated_at": "2026-12-09T20:50:49Z",
+      "url": "https://github.com/obra/superpowers/issues/2282"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:writing-plans"
+      ],
+      "number": 2285,
+      "state": "open",
+      "title": "writing-plans: expected values in verification steps are asserted, not produced — and can be contradicted by the plan's own text",
+      "updated_at": "2026-12-09T20:50:51Z",
+      "url": "https://github.com/obra/superpowers/issues/2285"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2293,
+      "state": "open",
+      "title": "subagent-driven-development: the ledger records no in-flight task, so an outage mid-task re-dispatches work that is already committed",
+      "updated_at": "2026-12-09T20:50:52Z",
+      "url": "https://github.com/obra/superpowers/issues/2293"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2300,
+      "state": "open",
+      "title": "fix(sdd): review evidence-only responses without fake fixes",
+      "updated_at": "2026-12-09T20:53:04Z",
+      "url": "https://github.com/obra/superpowers/pull/2300"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "needs-rebase-to-dev-branch",
+        "skill:executing-plans",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2334,
+      "state": "open",
+      "title": "Plan sets: all plans written up front, each listing the set; executors continue into the next plan",
+      "updated_at": "2026-12-09T20:53:08Z",
+      "url": "https://github.com/obra/superpowers/pull/2334"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "needs-rebase-to-dev-branch",
+        "skill:executing-plans",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2340,
+      "state": "open",
+      "title": "Plans as directories (a header file plus one file per task), and a boundary check before each next plan",
+      "updated_at": "2026-12-09T20:53:11Z",
+      "url": "https://github.com/obra/superpowers/pull/2340"
     },
     {
       "kind": "pull_request",
@@ -153,24 +433,12 @@
     {
       "kind": "pull_request",
       "labels": [
-        "bug",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2359,
-      "state": "open",
-      "title": "fix(sdd): stop task-brief leaking trailing plan sections",
-      "updated_at": "2026-11-29T11:07:45Z",
-      "url": "https://github.com/obra/superpowers/pull/2359"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
         "documentation"
       ],
       "number": 2387,
       "state": "open",
       "title": "docs(porting): cover asking your human partner a question",
-      "updated_at": "2026-11-29T11:07:42Z",
+      "updated_at": "2026-12-10T01:23:33Z",
       "url": "https://github.com/obra/superpowers/pull/2387"
     },
     {
@@ -187,27 +455,109 @@
     {
       "kind": "pull_request",
       "labels": [
+        "enhancement",
         "skill:brainstorming",
         "skill:dispatching-parallel-agents",
-        "skill:requesting-code-review"
+        "skill:requesting-code-review",
+        "subagents"
       ],
       "number": 2400,
       "state": "open",
       "title": "Require an explicit model on subagent dispatches outside SDD (from #2193, needs evals)",
-      "updated_at": "2026-12-07T16:30:59Z",
+      "updated_at": "2026-12-09T20:53:18Z",
       "url": "https://github.com/obra/superpowers/pull/2400"
     },
     {
       "kind": "issue",
       "labels": [
-        "claude-code",
-        "skill:executing-plans"
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:executing-plans",
+        "skill:subagent-driven-development"
       ],
-      "number": 2510,
+      "number": 2406,
       "state": "open",
-      "title": "executing-plans: agent changed an approved plan by a ledger \"Ruling:\" without asking, while CLAUDE.md said \"flag real problems and wait\", then claimed the phase done with verify lines unmet (Claude Code)",
-      "updated_at": "2026-11-14T22:29:41Z",
-      "url": "https://github.com/obra/superpowers/issues/2510"
+      "title": "task-brief: the last task of a section absorbs the following non-Task heading and its prose",
+      "updated_at": "2026-12-09T20:50:54Z",
+      "url": "https://github.com/obra/superpowers/issues/2406"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2440,
+      "state": "open",
+      "title": "task-reviewer-prompt: requiring file:line for every passed check makes reviewers compute line numbers from diff offsets",
+      "updated_at": "2026-12-09T20:50:56Z",
+      "url": "https://github.com/obra/superpowers/issues/2440"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "codex",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2443,
+      "state": "open",
+      "title": "subagent-driven-development: implementers commit their ignored report files, and task review accepts them",
+      "updated_at": "2026-12-09T20:50:58Z",
+      "url": "https://github.com/obra/superpowers/issues/2443"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "skill:subagent-driven-development",
+        "skill:test-driven-development"
+      ],
+      "number": 2445,
+      "state": "open",
+      "title": "test-driven-development and subagent-driven-development disagree on running the full suite after a fix",
+      "updated_at": "2026-12-09T20:51:00Z",
+      "url": "https://github.com/obra/superpowers/issues/2445"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "skill:executing-plans",
+        "skill:requesting-code-review",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2446,
+      "state": "open",
+      "title": "Final whole-branch review: code-reviewer.md re-derives the diff and has no model slot, contrary to SDD's Final Review",
+      "updated_at": "2026-12-09T20:51:01Z",
+      "url": "https://github.com/obra/superpowers/issues/2446"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:writing-skills"
+      ],
+      "number": 2454,
+      "state": "open",
+      "title": "writing-skills: word-count targets that the shipped skills exceed",
+      "updated_at": "2026-12-09T21:02:38Z",
+      "url": "https://github.com/obra/superpowers/issues/2454"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "documentation",
+        "skill:brainstorming"
+      ],
+      "number": 2464,
+      "state": "open",
+      "title": "docs: brainstorming rebuild eval results",
+      "updated_at": "2026-12-09T20:53:26Z",
+      "url": "https://github.com/obra/superpowers/pull/2464"
     },
     {
       "kind": "pull_request",
@@ -215,28 +565,106 @@
         "enhancement",
         "hooks",
         "new-harness",
-        "no-obvious-human-review",
         "skill:using-superpowers"
       ],
-      "number": 2542,
+      "number": 2477,
       "state": "open",
-      "title": "feat: add native Qoder plugin support",
-      "updated_at": "2026-11-11T13:53:50Z",
-      "url": "https://github.com/obra/superpowers/pull/2542"
+      "title": "Add Cline harness integration (in-process plugin)",
+      "updated_at": "2026-12-10T11:07:35Z",
+      "url": "https://github.com/obra/superpowers/pull/2477"
     },
     {
       "kind": "pull_request",
       "labels": [
-        "needs-rebase-to-dev-branch",
+        "codex",
         "pr-template-rules-ignored",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
+        "skill:brainstorming",
+        "upstream-bug"
       ],
-      "number": 2543,
+      "number": 2478,
       "state": "open",
-      "title": "fix(task-brief): diagnose translated Task headings",
-      "updated_at": "2026-11-11T13:53:45Z",
-      "url": "https://github.com/obra/superpowers/pull/2543"
+      "title": "brainstorming: tell Codex to use the Visual Companion, not its native inline visualizer",
+      "updated_at": "2026-12-09T20:53:33Z",
+      "url": "https://github.com/obra/superpowers/pull/2478"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "codex",
+        "documentation",
+        "hermes",
+        "muse"
+      ],
+      "number": 2480,
+      "state": "open",
+      "title": "Codex sync: exclude Hermes and Muse manifests; porting guide: Appendix A is examples",
+      "updated_at": "2026-12-09T20:53:36Z",
+      "url": "https://github.com/obra/superpowers/pull/2480"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "bug",
+        "codex"
+      ],
+      "number": 2504,
+      "state": "open",
+      "title": "fix(codex): fall back to sha256sum when shasum is unavailable",
+      "updated_at": "2026-12-09T20:53:41Z",
+      "url": "https://github.com/obra/superpowers/pull/2504"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "claude-code",
+        "hooks"
+      ],
+      "number": 2505,
+      "state": "open",
+      "title": "SessionStart hook never runs in Claude desktop SSH remote sessions; naming the hooks file in plugin.json fixes it",
+      "updated_at": "2026-12-09T20:51:05Z",
+      "url": "https://github.com/obra/superpowers/issues/2505"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "codex",
+        "skill:using-git-worktrees"
+      ],
+      "number": 2506,
+      "state": "open",
+      "title": "[Codex] using-git-worktrees is read, but design approval is used to skip worktree consent (v7.0.0)",
+      "updated_at": "2026-12-09T20:51:07Z",
+      "url": "https://github.com/obra/superpowers/issues/2506"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "opencode",
+        "skill:executing-plans",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2508,
+      "state": "open",
+      "title": "opencode permission handling for skill scripts",
+      "updated_at": "2026-12-09T20:51:09Z",
+      "url": "https://github.com/obra/superpowers/issues/2508"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "claude-code",
+        "skill:executing-plans"
+      ],
+      "number": 2510,
+      "state": "open",
+      "title": "executing-plans: agent changed an approved plan by a ledger \"Ruling:\" without asking, while CLAUDE.md said \"flag real problems and wait\", then claimed the phase done with verify lines unmet (Claude Code)",
+      "updated_at": "2026-12-09T20:51:11Z",
+      "url": "https://github.com/obra/superpowers/issues/2510"
     },
     {
       "kind": "issue",
@@ -252,6 +680,33 @@
       "url": "https://github.com/obra/superpowers/issues/2546"
     },
     {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "codex",
+        "issue-template-rules-ignored",
+        "needs-repro-case"
+      ],
+      "number": 2559,
+      "state": "open",
+      "title": "ChatGPT marketplace import rejects .agents/plugins/marketplace.json source URL './' ",
+      "updated_at": "2026-12-09T20:51:13Z",
+      "url": "https://github.com/obra/superpowers/issues/2559"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "claude-code",
+        "enhancement",
+        "skill:brainstorming"
+      ],
+      "number": 2567,
+      "state": "open",
+      "title": "brainstorming: the Builder check has a fallback for \"no subagent tool\" but not for a harness that only allows spawning when the user asks",
+      "updated_at": "2026-12-09T20:51:15Z",
+      "url": "https://github.com/obra/superpowers/issues/2567"
+    },
+    {
       "kind": "pull_request",
       "labels": [
         "hermes",
@@ -262,6 +717,21 @@
       "title": "feat(hermes): re-inject bootstrap after compaction via post_compaction hook",
       "updated_at": "2026-11-30T16:35:37Z",
       "url": "https://github.com/obra/superpowers/pull/2586"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "needs-repro-case",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2587,
+      "state": "open",
+      "title": "writing-plans / subagent-driven-development: plans fix the type model task by task, so structural problems surface only at the broad review (Claude Code)",
+      "updated_at": "2026-12-09T20:51:19Z",
+      "url": "https://github.com/obra/superpowers/issues/2587"
     },
     {
       "kind": "issue",
@@ -283,30 +753,7 @@
     {
       "kind": "pull_request",
       "labels": [
-        "no-obvious-human-review",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2621,
-      "state": "open",
-      "title": "fix(sdd): sdd-workspace fails fast on unusable workspaces, never spins",
-      "updated_at": "2026-12-08T11:08:52Z",
-      "url": "https://github.com/obra/superpowers/pull/2621"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "no-obvious-human-review",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2622,
-      "state": "open",
-      "title": "fix(sdd): review-package rejects non-commit revisions with a clean error",
-      "updated_at": "2026-12-08T11:08:50Z",
-      "url": "https://github.com/obra/superpowers/pull/2622"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
+        "enhancement",
         "new-harness",
         "no-obvious-human-review",
         "pr-template-rules-ignored"
@@ -314,12 +761,13 @@
       "number": 2627,
       "state": "open",
       "title": "feat: add native Kilo Code integration",
-      "updated_at": "2026-12-07T11:11:03Z",
+      "updated_at": "2026-12-09T20:53:45Z",
       "url": "https://github.com/obra/superpowers/pull/2627"
     },
     {
       "kind": "pull_request",
       "labels": [
+        "enhancement",
         "skill:dispatching-parallel-agents",
         "skill:executing-plans",
         "skill:subagent-driven-development",
@@ -328,8 +776,125 @@
       "number": 2632,
       "state": "open",
       "title": "perf(skills): cut 1,462 tokens of context per load by dropping trigger-only \"When to Use\" sections",
-      "updated_at": "2026-12-07T11:11:02Z",
+      "updated_at": "2026-12-09T20:53:49Z",
       "url": "https://github.com/obra/superpowers/pull/2632"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "antigravity",
+        "automated-issue-report",
+        "bug",
+        "needs-repro-case",
+        "skill:using-superpowers",
+        "skill:writing-plans"
+      ],
+      "number": 2638,
+      "state": "open",
+      "title": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity)",
+      "updated_at": "2026-12-09T20:51:22Z",
+      "url": "https://github.com/obra/superpowers/issues/2638"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "skill:subagent-driven-development",
+        "skill:test-driven-development"
+      ],
+      "number": 2651,
+      "state": "open",
+      "title": "subagent-driven-development: task reviewer isn't told to flag a report with no RED evidence",
+      "updated_at": "2026-12-09T20:51:24Z",
+      "url": "https://github.com/obra/superpowers/issues/2651"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "new-harness",
+        "question"
+      ],
+      "number": 2682,
+      "state": "open",
+      "title": "Cline (VS Code extension): supported installation method / plans for support?",
+      "updated_at": "2026-12-09T20:51:28Z",
+      "url": "https://github.com/obra/superpowers/issues/2682"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2683,
+      "state": "open",
+      "title": "subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with very long lines",
+      "updated_at": "2026-12-09T20:51:31Z",
+      "url": "https://github.com/obra/superpowers/issues/2683"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "skill:using-superpowers"
+      ],
+      "number": 2684,
+      "state": "open",
+      "title": "fix: emphasize invoking all applicable skills",
+      "updated_at": "2026-12-09T20:53:53Z",
+      "url": "https://github.com/obra/superpowers/pull/2684"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2688,
+      "state": "open",
+      "title": "writing-plans / task reviewer: plan text that fixes UI copy or behaviour is a claim against the spec, and the per-task review never checks it",
+      "updated_at": "2026-12-09T20:51:33Z",
+      "url": "https://github.com/obra/superpowers/issues/2688"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "skill:finishing-a-development-branch"
+      ],
+      "number": 2689,
+      "state": "open",
+      "title": "finishing-a-development-branch: a merge that changes package.json or adds a migration needs the install/migrate in the same block as the merge, before the merged-result test run",
+      "updated_at": "2026-12-09T20:51:35Z",
+      "url": "https://github.com/obra/superpowers/issues/2689"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "skill:dispatching-parallel-agents",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2691,
+      "state": "open",
+      "title": "dispatching-parallel-agents: a launch reported as rejected may already have run — inspect every workspace before reporting state or relaunching",
+      "updated_at": "2026-12-09T20:51:36Z",
+      "url": "https://github.com/obra/superpowers/issues/2691"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "opencode"
+      ],
+      "number": 2713,
+      "state": "open",
+      "title": "OpenCode: bootstrap injection into unparented Magic Context hidden runs causes hidden_prompt_unrecognized",
+      "updated_at": "2026-12-09T20:51:40Z",
+      "url": "https://github.com/obra/superpowers/issues/2713"
     },
     {
       "kind": "issue",
@@ -337,343 +902,97 @@
         "enhancement",
         "skill:subagent-driven-development"
       ],
-      "number": 2651,
-      "state": "open",
-      "title": "subagent-driven-development: task reviewer isn't told to flag a report with no RED evidence",
-      "updated_at": "2026-11-11T19:11:43Z",
-      "url": "https://github.com/obra/superpowers/issues/2651"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "skill:executing-plans"
-      ],
-      "number": 2652,
-      "state": "open",
-      "title": "fix(executing-plans): invoke task-start and task-done sdd helpers via bash (#2642)",
-      "updated_at": "2026-12-08T11:09:19Z",
-      "url": "https://github.com/obra/superpowers/pull/2652"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "automated-issue-report",
-        "claude-code",
-        "issue-template-rules-ignored",
-        "needs-repro-case",
-        "skill:receiving-code-review",
-        "skill:verification-before-completion"
-      ],
-      "number": 2660,
-      "state": "open",
-      "title": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code)",
-      "updated_at": "2026-11-28T13:28:26Z",
-      "url": "https://github.com/obra/superpowers/issues/2660"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2680,
-      "state": "open",
-      "title": "ci: add tier-1 GitHub Actions workflow for deterministic plugin tests",
-      "updated_at": "2026-12-07T11:10:58Z",
-      "url": "https://github.com/obra/superpowers/pull/2680"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2683,
-      "state": "open",
-      "title": "subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with very long lines",
-      "updated_at": "2026-11-11T14:01:06Z",
-      "url": "https://github.com/obra/superpowers/issues/2683"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2684,
-      "state": "open",
-      "title": "fix: emphasize invoking all applicable skills",
-      "updated_at": "2026-12-06T11:06:15Z",
-      "url": "https://github.com/obra/superpowers/pull/2684"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2685,
-      "state": "open",
-      "title": "writing-plans / execution chain: after Claude Code native plan-mode approval, no superpowers skill after brainstorming fires (Claude Code)",
-      "updated_at": "2026-11-12T03:29:27Z",
-      "url": "https://github.com/obra/superpowers/issues/2685"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2687,
-      "state": "open",
-      "title": "writing-plans: a \"confirm the environment\" step that reads a menu verifies the wrong layer — end it in the cheapest action the platform would refuse",
-      "updated_at": "2026-11-12T10:00:58Z",
-      "url": "https://github.com/obra/superpowers/issues/2687"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2688,
-      "state": "open",
-      "title": "writing-plans / task reviewer: plan text that fixes UI copy or behaviour is a claim against the spec, and the per-task review never checks it",
-      "updated_at": "2026-11-12T10:01:39Z",
-      "url": "https://github.com/obra/superpowers/issues/2688"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2689,
-      "state": "open",
-      "title": "finishing-a-development-branch: a merge that changes package.json or adds a migration needs the install/migrate in the same block as the merge, before the merged-result test run",
-      "updated_at": "2026-11-12T23:53:05Z",
-      "url": "https://github.com/obra/superpowers/issues/2689"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2691,
-      "state": "open",
-      "title": "dispatching-parallel-agents: a launch reported as rejected may already have run — inspect every workspace before reporting state or relaunching",
-      "updated_at": "2026-11-12T10:03:18Z",
-      "url": "https://github.com/obra/superpowers/issues/2691"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2692,
-      "state": "open",
-      "title": "subagent-driven-development: the helpers assume the repo shares the controller's filesystem — a remote-shell repo needs a documented path",
-      "updated_at": "2026-11-12T10:03:54Z",
-      "url": "https://github.com/obra/superpowers/issues/2692"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2696,
-      "state": "open",
-      "title": "subagent-driven-development: require per-unit commits in executor prompts so a dead subagent leaves recoverable work",
-      "updated_at": "2026-11-13T12:38:53Z",
-      "url": "https://github.com/obra/superpowers/issues/2696"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2698,
-      "state": "open",
-      "title": "Fix dead skill references and cross-skill boundaries across nine skills and their reference files",
-      "updated_at": "2026-12-06T11:06:18Z",
-      "url": "https://github.com/obra/superpowers/pull/2698"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2706,
-      "state": "open",
-      "title": "finishing-a-development-branch deletes never-committed worktree files during \"merge and clean up\" (24/24 runs); executing-plans commits to main without consent (21/21). Fix attached, 0/21 after.",
-      "updated_at": "2026-11-15T13:54:41Z",
-      "url": "https://github.com/obra/superpowers/issues/2706"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2707,
-      "state": "open",
-      "title": "Keep never-committed worktree files during cleanup; branch before executing a plan on main",
-      "updated_at": "2026-11-24T11:06:49Z",
-      "url": "https://github.com/obra/superpowers/pull/2707"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2710,
-      "state": "open",
-      "title": "executing-plans: task-boundary context checkpoints and capability-aware compaction guidance for long plans",
-      "updated_at": "2026-11-16T09:53:51Z",
-      "url": "https://github.com/obra/superpowers/issues/2710"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2713,
-      "state": "open",
-      "title": "OpenCode: bootstrap injection into unparented Magic Context hidden runs causes hidden_prompt_unrecognized",
-      "updated_at": "2026-11-17T01:40:37Z",
-      "url": "https://github.com/obra/superpowers/issues/2713"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
       "number": 2716,
       "state": "open",
       "title": "subagent-driven-development: the fix-loop model escalation (rounds 4-5) has no stated scope, so the escalated implementer carries on into later tasks",
-      "updated_at": "2026-11-19T02:11:42Z",
+      "updated_at": "2026-12-09T20:51:42Z",
       "url": "https://github.com/obra/superpowers/issues/2716"
     },
     {
       "kind": "pull_request",
-      "labels": [],
-      "number": 2718,
-      "state": "open",
-      "title": "fix(sdd): scope fix-loop model escalation to current task (#2716)",
-      "updated_at": "2026-11-23T19:47:20Z",
-      "url": "https://github.com/obra/superpowers/pull/2718"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
+      "labels": [
+        "bug",
+        "skill:subagent-driven-development"
+      ],
       "number": 2721,
       "state": "open",
       "title": "fix(sdd): include committed submodule updates in review packages",
-      "updated_at": "2026-11-23T19:47:15Z",
+      "updated_at": "2026-12-09T20:53:57Z",
       "url": "https://github.com/obra/superpowers/pull/2721"
     },
     {
       "kind": "issue",
-      "labels": [],
-      "number": 2723,
-      "state": "open",
-      "title": "superpowers: executing-plans helpers still exec sibling scripts directly, so Native execution fails where exec bits are stripped",
-      "updated_at": "2026-11-28T06:06:39Z",
-      "url": "https://github.com/obra/superpowers/issues/2723"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2724,
-      "state": "open",
-      "title": "superpowers: requesting-code-review defaults BASE to HEAD~1, which reviews only the last commit of multi-commit work",
-      "updated_at": "2026-11-21T02:07:26Z",
-      "url": "https://github.com/obra/superpowers/issues/2724"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
-      "number": 2726,
-      "state": "open",
-      "title": "superpowers: README workflow lines describe an older flow (worktree timing, plan code, review stages, finish options)",
-      "updated_at": "2026-11-21T02:08:50Z",
-      "url": "https://github.com/obra/superpowers/issues/2726"
-    },
-    {
-      "kind": "issue",
-      "labels": [],
+      "labels": [
+        "antigravity",
+        "automated-issue-report",
+        "bug",
+        "skill:using-superpowers"
+      ],
       "number": 2750,
       "state": "open",
       "title": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity)",
-      "updated_at": "2026-11-25T10:35:03Z",
+      "updated_at": "2026-12-09T20:51:54Z",
       "url": "https://github.com/obra/superpowers/issues/2750"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2751,
-      "state": "open",
-      "title": "Feature request: event-driven waiting + parallel dispatch for independent subagent tasks",
-      "updated_at": "2026-12-08T12:15:58Z",
-      "url": "https://github.com/obra/superpowers/issues/2751"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2753,
-      "state": "open",
-      "title": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes",
-      "updated_at": "2026-12-06T12:08:17Z",
-      "url": "https://github.com/obra/superpowers/issues/2753"
-    },
-    {
       "kind": "pull_request",
-      "labels": [],
-      "number": 2754,
-      "state": "open",
-      "title": "fix(requesting-code-review): avoid defaulting BASE to HEAD~1",
-      "updated_at": "2026-11-29T02:42:53Z",
-      "url": "https://github.com/obra/superpowers/pull/2754"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
+      "labels": [
+        "bug",
+        "skill:brainstorming"
+      ],
       "number": 2756,
       "state": "open",
       "title": "Tune brainstorming to be less annoying (#2530)",
-      "updated_at": "2026-11-28T07:26:40Z",
+      "updated_at": "2026-12-10T08:18:03Z",
       "url": "https://github.com/obra/superpowers/pull/2756"
     },
     {
       "kind": "issue",
       "labels": [
-        "enhancement"
+        "enhancement",
+        "skill:writing-plans"
       ],
       "number": 2758,
       "state": "open",
       "title": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope",
-      "updated_at": "2026-11-29T07:02:02Z",
+      "updated_at": "2026-12-09T20:51:57Z",
       "url": "https://github.com/obra/superpowers/issues/2758"
     },
     {
       "kind": "pull_request",
-      "labels": [],
+      "labels": [
+        "bug",
+        "pi"
+      ],
       "number": 2759,
       "state": "open",
       "title": "fix(pi): reasoning blocks are invalidated when superpowers inserts its instructions using the context hook",
-      "updated_at": "2026-11-30T11:04:49Z",
+      "updated_at": "2026-12-09T20:54:04Z",
       "url": "https://github.com/obra/superpowers/pull/2759"
     },
     {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2762,
-      "state": "open",
-      "title": "Keep external diff formatters out of review packages",
-      "updated_at": "2026-12-03T11:09:57Z",
-      "url": "https://github.com/obra/superpowers/pull/2762"
-    },
-    {
       "kind": "issue",
-      "labels": [],
+      "labels": [
+        "bug",
+        "hermes",
+        "issue-template-rules-ignored",
+        "skill:using-superpowers"
+      ],
       "number": 2765,
       "state": "open",
       "title": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected)",
-      "updated_at": "2026-12-03T17:16:44Z",
+      "updated_at": "2026-12-09T20:51:59Z",
       "url": "https://github.com/obra/superpowers/issues/2765"
     },
     {
-      "kind": "issue",
-      "labels": [],
-      "number": 2768,
-      "state": "open",
-      "title": "writing-plans: plan header hard-codes \"subagent-driven-development (recommended)\", contradicting the per-plan recommendation in the handoff",
-      "updated_at": "2026-12-03T07:40:54Z",
-      "url": "https://github.com/obra/superpowers/issues/2768"
-    },
-    {
       "kind": "pull_request",
-      "labels": [],
+      "labels": [
+        "skill:writing-plans"
+      ],
       "number": 2769,
       "state": "open",
       "title": "fix(writing-plans): blank line between paragraphs and bullet lists in plan template",
-      "updated_at": "2026-12-09T11:06:28Z",
+      "updated_at": "2026-12-09T20:54:16Z",
       "url": "https://github.com/obra/superpowers/pull/2769"
     },
     {
@@ -687,35 +1006,50 @@
     },
     {
       "kind": "issue",
-      "labels": [],
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:writing-plans"
+      ],
       "number": 2771,
       "state": "open",
       "title": "writing-plans: Self-Review never asks the planner to run the check commands the plan names",
-      "updated_at": "2026-12-03T19:44:49Z",
+      "updated_at": "2026-12-09T20:52:01Z",
       "url": "https://github.com/obra/superpowers/issues/2771"
     },
     {
       "kind": "issue",
-      "labels": [],
-      "number": 2772,
+      "labels": [
+        "enhancement",
+        "skill:executing-plans",
+        "skill:finishing-a-development-branch",
+        "skill:subagent-driven-development",
+        "skill:using-git-worktrees",
+        "skill:writing-plans",
+        "worktrees"
+      ],
+      "number": 2777,
       "state": "open",
-      "title": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents",
-      "updated_at": "2026-12-06T18:57:47Z",
-      "url": "https://github.com/obra/superpowers/issues/2772"
+      "title": "Multi-repo workspace: execution skills resolve the planning repo, not the code repos (follow-up to #710)",
+      "updated_at": "2026-12-09T21:06:16Z",
+      "url": "https://github.com/obra/superpowers/issues/2777"
     },
     {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2773,
+      "kind": "issue",
+      "labels": [
+        "documentation",
+        "skills"
+      ],
+      "number": 2780,
       "state": "open",
-      "title": "sdd: freeze review inputs and detect mutation by hash",
-      "updated_at": "2026-12-09T11:06:27Z",
-      "url": "https://github.com/obra/superpowers/pull/2773"
+      "title": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them",
+      "updated_at": "2026-12-10T05:20:10Z",
+      "url": "https://github.com/obra/superpowers/issues/2780"
     }
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "8e2d93922f563e916a805ddcea136c11f811c745",
+    "dev_sha": "e840f2b34abb228c394d7db47249c61d233b96ea",
     "release": {
       "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
       "tag": "v7.0.2",
