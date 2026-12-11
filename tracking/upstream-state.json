@@ -97,20 +97,6 @@
       "url": "https://github.com/obra/superpowers/issues/921"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "claude-code",
-        "codex",
-        "enhancement",
-        "skill:subagent-driven-development"
-      ],
-      "number": 1747,
-      "state": "open",
-      "title": "SDD has no effort-level dimension: subagents run at session effort regardless of task complexity",
-      "updated_at": "2026-11-15T09:15:38Z",
-      "url": "https://github.com/obra/superpowers/issues/1747"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -232,18 +218,6 @@
       "url": "https://github.com/obra/superpowers/pull/2126"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "skill:brainstorming"
-      ],
-      "number": 2129,
-      "state": "open",
-      "title": "brainstorming: research prior art / existing solutions before design",
-      "updated_at": "2026-11-15T08:52:38Z",
-      "url": "https://github.com/obra/superpowers/issues/2129"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -309,20 +283,6 @@
       "title": "Establish a remote-safety boundary in git-workflow skills (#2219)",
       "updated_at": "2026-12-09T20:52:56Z",
       "url": "https://github.com/obra/superpowers/pull/2228"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "codex",
-        "documentation",
-        "issue-template-rules-ignored",
-        "skill:using-superpowers"
-      ],
-      "number": 2260,
-      "state": "open",
-      "title": "Codex reference assumes spawn capabilities unavailable in an observed desktop session",
-      "updated_at": "2026-11-13T16:17:42Z",
-      "url": "https://github.com/obra/superpowers/issues/2260"
     },
     {
       "kind": "pull_request",
@@ -431,6 +391,28 @@
       "url": "https://github.com/obra/superpowers/pull/2358"
     },
     {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "hooks",
+        "issue-template-rules-ignored",
+        "skill:brainstorming",
+        "skill:executing-plans",
+        "skill:receiving-code-review",
+        "skill:subagent-driven-development",
+        "skill:systematic-debugging",
+        "skill:test-driven-development",
+        "skill:using-superpowers",
+        "skill:verification-before-completion",
+        "skill:writing-skills"
+      ],
+      "number": 2377,
+      "state": "open",
+      "title": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models",
+      "updated_at": "2026-12-11T04:02:46Z",
+      "url": "https://github.com/obra/superpowers/issues/2377"
+    },
+    {
       "kind": "pull_request",
       "labels": [
         "documentation"
@@ -440,17 +422,6 @@
       "title": "docs(porting): cover asking your human partner a question",
       "updated_at": "2026-12-10T01:23:33Z",
       "url": "https://github.com/obra/superpowers/pull/2387"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement"
-      ],
-      "number": 2398,
-      "state": "open",
-      "title": "Master tracking ticket for configurability",
-      "updated_at": "2026-11-22T07:57:00Z",
-      "url": "https://github.com/obra/superpowers/issues/2398"
     },
     {
       "kind": "pull_request",
@@ -931,20 +902,8 @@
       "number": 2750,
       "state": "open",
       "title": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity)",
-      "updated_at": "2026-12-09T20:51:54Z",
+      "updated_at": "2026-12-11T08:12:04Z",
       "url": "https://github.com/obra/superpowers/issues/2750"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "bug",
-        "skill:brainstorming"
-      ],
-      "number": 2756,
-      "state": "open",
-      "title": "Tune brainstorming to be less annoying (#2530)",
-      "updated_at": "2026-12-10T08:18:03Z",
-      "url": "https://github.com/obra/superpowers/pull/2756"
     },
     {
       "kind": "issue",
@@ -967,7 +926,7 @@
       "number": 2759,
       "state": "open",
       "title": "fix(pi): reasoning blocks are invalidated when superpowers inserts its instructions using the context hook",
-      "updated_at": "2026-12-09T20:54:04Z",
+      "updated_at": "2026-12-10T21:45:32Z",
       "url": "https://github.com/obra/superpowers/pull/2759"
     },
     {
@@ -1043,13 +1002,13 @@
       "number": 2780,
       "state": "open",
       "title": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them",
-      "updated_at": "2026-12-10T05:20:10Z",
+      "updated_at": "2026-12-10T18:34:10Z",
       "url": "https://github.com/obra/superpowers/issues/2780"
     }
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "e840f2b34abb228c394d7db47249c61d233b96ea",
+    "dev_sha": "fbcdaf83a7b3e68602f21a7266b73d29a786ccfe",
     "release": {
       "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
       "tag": "v7.0.2",
