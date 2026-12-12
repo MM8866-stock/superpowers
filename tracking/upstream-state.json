@@ -4,56 +4,7 @@
     "repository": "prime-radiant-inc/superpowers-evals",
     "sha": "e64684cd1fa270c464ac797747e45bbe8d127e8b"
   },
-  "high_value_changes": [
-    {
-      "filename": ".codex-plugin/plugin.json",
-      "status": "modified"
-    },
-    {
-      "filename": "scripts/package-codex-plugin.sh",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/subagent-driven-development/SKILL.md",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/subagent-driven-development/implementer-prompt.md",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/subagent-driven-development/references/branch-guard.md",
-      "status": "added"
-    },
-    {
-      "filename": "skills/subagent-driven-development/references/final-review.md",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/subagent-driven-development/scripts/review-package",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/subagent-driven-development/scripts/sdd-workspace",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/subagent-driven-development/scripts/task-brief",
-      "status": "modified"
-    },
-    {
-      "filename": "skills/using-superpowers/references/codex-tools.md",
-      "status": "modified"
-    },
-    {
-      "filename": "tests/codex/test-marketplace-manifest.sh",
-      "status": "modified"
-    },
-    {
-      "filename": "tests/codex/test-package-codex-plugin.sh",
-      "status": "modified"
-    }
-  ],
+  "high_value_changes": [],
   "relevant_items": [
     {
       "kind": "issue",
@@ -705,23 +656,6 @@
       "url": "https://github.com/obra/superpowers/issues/2587"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "automated-issue-report",
-        "claude-code",
-        "issue-template-rules-ignored",
-        "needs-repro-case",
-        "skill:brainstorming",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
-      ],
-      "number": 2612,
-      "state": "open",
-      "title": "subagent-driven-development: 15-task port of a ~2,000-line R script hit 5 session limits; coordinator context grew to 830k tokens (Claude Code)",
-      "updated_at": "2026-11-23T05:34:43Z",
-      "url": "https://github.com/obra/superpowers/issues/2612"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -1004,15 +938,35 @@
       "title": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them",
       "updated_at": "2026-12-10T18:34:10Z",
       "url": "https://github.com/obra/superpowers/issues/2780"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug"
+      ],
+      "number": 2793,
+      "state": "open",
+      "title": "Codex release packaging picks up stale skill metadata from a local directory",
+      "updated_at": "2026-12-12T00:15:04Z",
+      "url": "https://github.com/obra/superpowers/issues/2793"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2794,
+      "state": "open",
+      "title": "Build Codex portal packages without a previous release",
+      "updated_at": "2026-12-12T11:07:31Z",
+      "url": "https://github.com/obra/superpowers/pull/2794"
     }
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "fbcdaf83a7b3e68602f21a7266b73d29a786ccfe",
+    "dev_sha": "f9e51d55d358662aa0112506d20c8e2388f09029",
     "release": {
-      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
-      "tag": "v7.0.2",
-      "url": "https://github.com/obra/superpowers/releases/tag/v7.0.2"
+      "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "tag": "v7.1.0",
+      "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0"
     },
     "repository": "obra/superpowers"
   }
