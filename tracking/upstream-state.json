@@ -345,6 +345,20 @@
       "kind": "issue",
       "labels": [
         "enhancement",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2368,
+      "state": "open",
+      "title": "SDD: opt-in DAG/wave execution for independent plan tasks (not Agent Teams)",
+      "updated_at": "2026-12-13T13:30:07Z",
+      "url": "https://github.com/obra/superpowers/issues/2368"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
         "hooks",
         "issue-template-rules-ignored",
         "skill:brainstorming",
@@ -958,6 +972,15 @@
       "title": "Build Codex portal packages without a previous release",
       "updated_at": "2026-12-12T11:07:31Z",
       "url": "https://github.com/obra/superpowers/pull/2794"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2795,
+      "state": "open",
+      "title": "Audit hardening: fix stop-server data-loss bug, add deterministic CI, close shell seams",
+      "updated_at": "2026-12-13T11:09:32Z",
+      "url": "https://github.com/obra/superpowers/pull/2795"
     }
   ],
   "schema_version": 1,
