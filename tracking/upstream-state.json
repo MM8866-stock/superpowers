@@ -102,22 +102,6 @@
       "kind": "issue",
       "labels": [
         "enhancement",
-        "issue-template-rules-ignored",
-        "skill:brainstorming",
-        "skill:dispatching-parallel-agents",
-        "skill:requesting-code-review",
-        "skill:writing-plans"
-      ],
-      "number": 2034,
-      "state": "open",
-      "title": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model",
-      "updated_at": "2026-11-25T11:51:56Z",
-      "url": "https://github.com/obra/superpowers/issues/2034"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
         "skill:subagent-driven-development",
         "skill:test-driven-development"
       ],
@@ -167,19 +151,6 @@
       "title": "feat(kiro): add Kiro v3 support via native custom agent + Agent Skills",
       "updated_at": "2026-12-09T20:52:37Z",
       "url": "https://github.com/obra/superpowers/pull/2126"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "enhancement",
-        "new-harness",
-        "skill:using-superpowers"
-      ],
-      "number": 2144,
-      "state": "open",
-      "title": "feat: add DeepSeek Harness (dsh) support",
-      "updated_at": "2026-11-25T11:00:19Z",
-      "url": "https://github.com/obra/superpowers/pull/2144"
     },
     {
       "kind": "pull_request",
@@ -414,7 +385,7 @@
       "number": 2406,
       "state": "open",
       "title": "task-brief: the last task of a section absorbs the following non-Task heading and its prose",
-      "updated_at": "2026-12-09T20:50:54Z",
+      "updated_at": "2026-12-13T15:17:16Z",
       "url": "https://github.com/obra/superpowers/issues/2406"
     },
     {
@@ -981,6 +952,15 @@
       "title": "Audit hardening: fix stop-server data-loss bug, add deterministic CI, close shell seams",
       "updated_at": "2026-12-13T11:09:32Z",
       "url": "https://github.com/obra/superpowers/pull/2795"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2796,
+      "state": "open",
+      "title": "feat(omp): add references/omp-tools.md and Platform Adaptation pointer",
+      "updated_at": "2026-12-14T11:04:25Z",
+      "url": "https://github.com/obra/superpowers/pull/2796"
     }
   ],
   "schema_version": 1,
