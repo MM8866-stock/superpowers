@@ -101,19 +101,6 @@
     {
       "kind": "issue",
       "labels": [
-        "enhancement",
-        "skill:subagent-driven-development",
-        "skill:test-driven-development"
-      ],
-      "number": 2092,
-      "state": "open",
-      "title": "test-driven-development: a test whose arrange step silently fails passes every gate (mental mutation check, optional SDD red evidence)",
-      "updated_at": "2026-11-28T12:28:59Z",
-      "url": "https://github.com/obra/superpowers/issues/2092"
-    },
-    {
-      "kind": "issue",
-      "labels": [
         "claude-code",
         "enhancement",
         "issue-template-rules-ignored",
@@ -300,19 +287,6 @@
       "url": "https://github.com/obra/superpowers/pull/2340"
     },
     {
-      "kind": "pull_request",
-      "labels": [
-        "enhancement",
-        "skill:requesting-code-review",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2358,
-      "state": "open",
-      "title": "fix(sdd): stop the controller's context growing without bound",
-      "updated_at": "2026-11-29T11:42:57Z",
-      "url": "https://github.com/obra/superpowers/pull/2358"
-    },
-    {
       "kind": "issue",
       "labels": [
         "enhancement",
@@ -325,6 +299,20 @@
       "title": "SDD: opt-in DAG/wave execution for independent plan tasks (not Agent Teams)",
       "updated_at": "2026-12-13T13:30:07Z",
       "url": "https://github.com/obra/superpowers/issues/2368"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "codex",
+        "needs-repro-case",
+        "skill:brainstorming"
+      ],
+      "number": 2372,
+      "state": "open",
+      "title": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1)",
+      "updated_at": "2026-12-15T05:41:43Z",
+      "url": "https://github.com/obra/superpowers/issues/2372"
     },
     {
       "kind": "issue",
@@ -345,7 +333,7 @@
       "number": 2377,
       "state": "open",
       "title": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models",
-      "updated_at": "2026-12-11T04:02:46Z",
+      "updated_at": "2026-12-14T20:42:32Z",
       "url": "https://github.com/obra/superpowers/issues/2377"
     },
     {
@@ -576,19 +564,6 @@
     {
       "kind": "issue",
       "labels": [
-        "enhancement",
-        "skill:executing-plans",
-        "skill:test-driven-development"
-      ],
-      "number": 2546,
-      "state": "open",
-      "title": "test-driven-development / executing-plans: \"batch the test and the code to save a turn\" is missing from the rationalization table, and fix-pass ledger lines don't require RED output",
-      "updated_at": "2026-11-28T12:28:57Z",
-      "url": "https://github.com/obra/superpowers/issues/2546"
-    },
-    {
-      "kind": "issue",
-      "labels": [
         "bug",
         "codex",
         "issue-template-rules-ignored",
@@ -612,18 +587,6 @@
       "title": "brainstorming: the Builder check has a fallback for \"no subagent tool\" but not for a harness that only allows spawning when the user asks",
       "updated_at": "2026-12-09T20:51:15Z",
       "url": "https://github.com/obra/superpowers/issues/2567"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
-        "hermes",
-        "hooks"
-      ],
-      "number": 2586,
-      "state": "open",
-      "title": "feat(hermes): re-inject bootstrap after compaction via post_compaction hook",
-      "updated_at": "2026-11-30T16:35:37Z",
-      "url": "https://github.com/obra/superpowers/pull/2586"
     },
     {
       "kind": "issue",
@@ -821,7 +784,7 @@
       "number": 2750,
       "state": "open",
       "title": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity)",
-      "updated_at": "2026-12-11T08:12:04Z",
+      "updated_at": "2026-12-15T11:59:58Z",
       "url": "https://github.com/obra/superpowers/issues/2750"
     },
     {
@@ -872,15 +835,6 @@
       "title": "fix(writing-plans): blank line between paragraphs and bullet lists in plan template",
       "updated_at": "2026-12-09T20:54:16Z",
       "url": "https://github.com/obra/superpowers/pull/2769"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2770,
-      "state": "open",
-      "title": "fix(brainstorming): keep the companion's project files out of git",
-      "updated_at": "2026-12-04T11:05:58Z",
-      "url": "https://github.com/obra/superpowers/pull/2770"
     },
     {
       "kind": "issue",
