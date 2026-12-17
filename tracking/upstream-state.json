@@ -342,7 +342,7 @@
       "number": 2377,
       "state": "open",
       "title": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models",
-      "updated_at": "2026-12-14T20:42:32Z",
+      "updated_at": "2026-12-16T18:43:33Z",
       "url": "https://github.com/obra/superpowers/issues/2377"
     },
     {
@@ -370,6 +370,19 @@
       "title": "Require an explicit model on subagent dispatches outside SDD (from #2193, needs evals)",
       "updated_at": "2026-12-09T20:53:18Z",
       "url": "https://github.com/obra/superpowers/pull/2400"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:requesting-code-review"
+      ],
+      "number": 2403,
+      "state": "open",
+      "title": "requesting-code-review defaults BASE_SHA to HEAD~1, which other skills forbid",
+      "updated_at": "2026-12-16T21:20:14Z",
+      "url": "https://github.com/obra/superpowers/issues/2403"
     },
     {
       "kind": "issue",
@@ -847,6 +860,15 @@
       "url": "https://github.com/obra/superpowers/pull/2769"
     },
     {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2770,
+      "state": "open",
+      "title": "fix(brainstorming): keep the companion's project files out of git",
+      "updated_at": "2026-12-04T11:05:58Z",
+      "url": "https://github.com/obra/superpowers/pull/2770"
+    },
+    {
       "kind": "issue",
       "labels": [
         "enhancement",
@@ -911,15 +933,6 @@
     {
       "kind": "pull_request",
       "labels": [],
-      "number": 2796,
-      "state": "open",
-      "title": "feat(omp): add references/omp-tools.md and Platform Adaptation pointer",
-      "updated_at": "2026-12-14T11:04:25Z",
-      "url": "https://github.com/obra/superpowers/pull/2796"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [],
       "number": 2805,
       "state": "open",
       "title": "Keep the Visual Companion running after file errors and escape launcher error JSON",
@@ -934,6 +947,15 @@
       "title": "task-brief: a plan title starting \"Phase <id>\" drops the whole plan header from every brief",
       "updated_at": "2026-12-16T09:08:21Z",
       "url": "https://github.com/obra/superpowers/issues/2806"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2808,
+      "state": "open",
+      "title": "Record custom Visual Companion choices",
+      "updated_at": "2026-12-16T18:58:25Z",
+      "url": "https://github.com/obra/superpowers/pull/2808"
     }
   ],
   "schema_version": 1,
