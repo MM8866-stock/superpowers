@@ -2,11 +2,31 @@
   "evals": {
     "default_branch": "main",
     "repository": "prime-radiant-inc/superpowers-evals",
-    "sha": "e64684cd1fa270c464ac797747e45bbe8d127e8b"
+    "sha": "f993ea5561f801ba05c7382f56eed2c29d9732c4"
   },
   "high_value_changes": [
     {
       "filename": "scripts/package-codex-plugin.sh",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/dispatching-parallel-agents/SKILL.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/SKILL.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/re-review-prompt.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/references/handling-reports.md",
+      "status": "modified"
+    },
+    {
+      "filename": "skills/subagent-driven-development/task-reviewer-prompt.md",
       "status": "modified"
     },
     {
@@ -342,7 +362,7 @@
       "number": 2377,
       "state": "open",
       "title": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models",
-      "updated_at": "2026-12-16T18:43:33Z",
+      "updated_at": "2026-12-17T19:01:40Z",
       "url": "https://github.com/obra/superpowers/issues/2377"
     },
     {
@@ -451,6 +471,19 @@
       "title": "Final whole-branch review: code-reviewer.md re-derives the diff and has no model slot, contrary to SDD's Final Review",
       "updated_at": "2026-12-09T20:51:01Z",
       "url": "https://github.com/obra/superpowers/issues/2446"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "skill:executing-plans",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2451,
+      "state": "open",
+      "title": "subagent-driven-development / executing-plans: the final report should be derived from a plan-to-diff mapping, not written freely",
+      "updated_at": "2026-12-17T18:44:58Z",
+      "url": "https://github.com/obra/superpowers/issues/2451"
     },
     {
       "kind": "issue",
@@ -668,7 +701,7 @@
       "number": 2638,
       "state": "open",
       "title": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity)",
-      "updated_at": "2026-12-09T20:51:22Z",
+      "updated_at": "2026-12-17T17:47:55Z",
       "url": "https://github.com/obra/superpowers/issues/2638"
     },
     {
@@ -931,15 +964,6 @@
       "url": "https://github.com/obra/superpowers/pull/2795"
     },
     {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2805,
-      "state": "open",
-      "title": "Keep the Visual Companion running after file errors and escape launcher error JSON",
-      "updated_at": "2026-12-16T11:33:25Z",
-      "url": "https://github.com/obra/superpowers/pull/2805"
-    },
-    {
       "kind": "issue",
       "labels": [],
       "number": 2806,
@@ -951,16 +975,16 @@
     {
       "kind": "pull_request",
       "labels": [],
-      "number": 2808,
+      "number": 2812,
       "state": "open",
-      "title": "Record custom Visual Companion choices",
-      "updated_at": "2026-12-16T18:58:25Z",
-      "url": "https://github.com/obra/superpowers/pull/2808"
+      "title": "Keep plan headers in task briefs when the title starts with a phase",
+      "updated_at": "2026-12-18T01:27:31Z",
+      "url": "https://github.com/obra/superpowers/pull/2812"
     }
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "1c696dab1e465dcd1cffddb70053ec8639b94595",
+    "dev_sha": "2c6a1a3fc30fcd459eb1f860a579b0fce46f2889",
     "release": {
       "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "tag": "v7.1.0",
