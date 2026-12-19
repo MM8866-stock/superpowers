@@ -26,6 +26,10 @@
       "status": "modified"
     },
     {
+      "filename": "skills/subagent-driven-development/scripts/task-brief",
+      "status": "modified"
+    },
+    {
       "filename": "skills/subagent-driven-development/task-reviewer-prompt.md",
       "status": "modified"
     },
@@ -469,7 +473,7 @@
       "number": 2446,
       "state": "open",
       "title": "Final whole-branch review: code-reviewer.md re-derives the diff and has no model slot, contrary to SDD's Final Review",
-      "updated_at": "2026-12-09T20:51:01Z",
+      "updated_at": "2026-12-18T16:45:33Z",
       "url": "https://github.com/obra/superpowers/issues/2446"
     },
     {
@@ -893,15 +897,6 @@
       "url": "https://github.com/obra/superpowers/pull/2769"
     },
     {
-      "kind": "pull_request",
-      "labels": [],
-      "number": 2770,
-      "state": "open",
-      "title": "fix(brainstorming): keep the companion's project files out of git",
-      "updated_at": "2026-12-04T11:05:58Z",
-      "url": "https://github.com/obra/superpowers/pull/2770"
-    },
-    {
       "kind": "issue",
       "labels": [
         "enhancement",
@@ -973,18 +968,45 @@
       "url": "https://github.com/obra/superpowers/issues/2806"
     },
     {
+      "kind": "issue",
+      "labels": [],
+      "number": 2815,
+      "state": "open",
+      "title": "Plan checkbox tracking not updated during task execution",
+      "updated_at": "2026-12-18T08:01:12Z",
+      "url": "https://github.com/obra/superpowers/issues/2815"
+    },
+    {
       "kind": "pull_request",
       "labels": [],
-      "number": 2812,
+      "number": 2816,
       "state": "open",
-      "title": "Keep plan headers in task briefs when the title starts with a phase",
-      "updated_at": "2026-12-18T01:27:31Z",
-      "url": "https://github.com/obra/superpowers/pull/2812"
+      "title": "docs(antigravity): update Antigravity CLI tool and model tier mapping",
+      "updated_at": "2026-12-18T20:51:57Z",
+      "url": "https://github.com/obra/superpowers/pull/2816"
+    },
+    {
+      "kind": "issue",
+      "labels": [],
+      "number": 2817,
+      "state": "open",
+      "title": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered",
+      "updated_at": "2026-12-18T16:42:33Z",
+      "url": "https://github.com/obra/superpowers/issues/2817"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2819,
+      "state": "open",
+      "title": "fix(hermes): re-inject bootstrap after context compaction drops marker",
+      "updated_at": "2026-12-19T03:27:47Z",
+      "url": "https://github.com/obra/superpowers/pull/2819"
     }
   ],
   "schema_version": 1,
   "upstream": {
-    "dev_sha": "2c6a1a3fc30fcd459eb1f860a579b0fce46f2889",
+    "dev_sha": "42a6c37ec9ed9cc05fb68186188886d5de3a0421",
     "release": {
       "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "tag": "v7.1.0",
