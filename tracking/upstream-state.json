@@ -366,7 +366,7 @@
       "number": 2377,
       "state": "open",
       "title": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models",
-      "updated_at": "2026-12-17T19:01:40Z",
+      "updated_at": "2026-12-19T20:46:51Z",
       "url": "https://github.com/obra/superpowers/issues/2377"
     },
     {
@@ -392,7 +392,7 @@
       "number": 2400,
       "state": "open",
       "title": "Require an explicit model on subagent dispatches outside SDD (from #2193, needs evals)",
-      "updated_at": "2026-12-09T20:53:18Z",
+      "updated_at": "2026-12-20T02:43:37Z",
       "url": "https://github.com/obra/superpowers/pull/2400"
     },
     {
@@ -1000,7 +1000,7 @@
       "number": 2819,
       "state": "open",
       "title": "fix(hermes): re-inject bootstrap after context compaction drops marker",
-      "updated_at": "2026-12-19T03:27:47Z",
+      "updated_at": "2026-12-19T11:07:37Z",
       "url": "https://github.com/obra/superpowers/pull/2819"
     }
   ],
