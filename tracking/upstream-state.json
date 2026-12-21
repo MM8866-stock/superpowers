@@ -40,47 +40,6 @@
   ],
   "relevant_items": [
     {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "kiro",
-        "new-harness"
-      ],
-      "number": 503,
-      "state": "open",
-      "title": "Add Support for Kiro CLI as an AI Provider",
-      "updated_at": "2026-12-09T20:50:39Z",
-      "url": "https://github.com/obra/superpowers/issues/503"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "claude-code",
-        "needs-categorization",
-        "needs-repro-case",
-        "skill:subagent-driven-development"
-      ],
-      "number": 743,
-      "state": "open",
-      "title": "Im seeing slowness in responses since using the skill",
-      "updated_at": "2026-12-09T20:50:41Z",
-      "url": "https://github.com/obra/superpowers/issues/743"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "issue-template-rules-ignored",
-        "skill:writing-plans"
-      ],
-      "number": 921,
-      "state": "open",
-      "title": "Iteration skill for post-execution plan refinement",
-      "updated_at": "2026-12-09T20:50:42Z",
-      "url": "https://github.com/obra/superpowers/issues/921"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -130,6 +89,22 @@
       "title": "Add ECA (Editor Code Assistant) harness support",
       "updated_at": "2026-12-09T20:52:29Z",
       "url": "https://github.com/obra/superpowers/pull/2005"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "enhancement",
+        "issue-template-rules-ignored",
+        "skill:brainstorming",
+        "skill:dispatching-parallel-agents",
+        "skill:requesting-code-review",
+        "skill:writing-plans"
+      ],
+      "number": 2034,
+      "state": "open",
+      "title": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model",
+      "updated_at": "2026-12-20T12:31:54Z",
+      "url": "https://github.com/obra/superpowers/issues/2034"
     },
     {
       "kind": "issue",
@@ -565,7 +540,7 @@
       "number": 2504,
       "state": "open",
       "title": "fix(codex): fall back to sha256sum when shasum is unavailable",
-      "updated_at": "2026-12-09T20:53:41Z",
+      "updated_at": "2026-12-20T12:19:52Z",
       "url": "https://github.com/obra/superpowers/pull/2504"
     },
     {
@@ -647,6 +622,18 @@
       "title": "brainstorming: the Builder check has a fallback for \"no subagent tool\" but not for a harness that only allows spawning when the user asks",
       "updated_at": "2026-12-09T20:51:15Z",
       "url": "https://github.com/obra/superpowers/issues/2567"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "hermes",
+        "hooks"
+      ],
+      "number": 2586,
+      "state": "open",
+      "title": "feat(hermes): re-inject bootstrap after compaction via post_compaction hook",
+      "updated_at": "2026-12-20T11:07:24Z",
+      "url": "https://github.com/obra/superpowers/pull/2586"
     },
     {
       "kind": "issue",
