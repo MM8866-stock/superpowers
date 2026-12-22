@@ -107,20 +107,6 @@
       "url": "https://github.com/obra/superpowers/issues/2034"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "claude-code",
-        "enhancement",
-        "issue-template-rules-ignored",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2096,
-      "state": "open",
-      "title": "subagent-driven-development: \"most capable available model\" for the final review gets under-resolved when the session model is above Opus",
-      "updated_at": "2026-12-09T20:50:45Z",
-      "url": "https://github.com/obra/superpowers/issues/2096"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -216,19 +202,6 @@
     {
       "kind": "issue",
       "labels": [
-        "bug",
-        "issue-template-rules-ignored",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2282,
-      "state": "open",
-      "title": "subagent-driven-development: implementer dispatches are gated on nothing — briefs get referenced unwritten and todo state never updates",
-      "updated_at": "2026-12-09T20:50:49Z",
-      "url": "https://github.com/obra/superpowers/issues/2282"
-    },
-    {
-      "kind": "issue",
-      "labels": [
         "enhancement",
         "issue-template-rules-ignored",
         "skill:writing-plans"
@@ -293,6 +266,19 @@
       "title": "Plans as directories (a header file plus one file per task), and a boundary check before each next plan",
       "updated_at": "2026-12-09T20:53:11Z",
       "url": "https://github.com/obra/superpowers/pull/2340"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "new-harness",
+        "skill:using-superpowers"
+      ],
+      "number": 2347,
+      "state": "open",
+      "title": "feat(openclaw): add native Superpowers bootstrap",
+      "updated_at": "2026-12-21T11:07:49Z",
+      "url": "https://github.com/obra/superpowers/pull/2347"
     },
     {
       "kind": "issue",
@@ -397,6 +383,19 @@
       "title": "task-brief: the last task of a section absorbs the following non-Task heading and its prose",
       "updated_at": "2026-12-15T22:10:22Z",
       "url": "https://github.com/obra/superpowers/issues/2406"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [
+        "enhancement",
+        "skill:subagent-driven-development",
+        "skill:writing-plans"
+      ],
+      "number": 2414,
+      "state": "open",
+      "title": "writing-plans, task-reviewer: name the colliding input behind string-shaped identity",
+      "updated_at": "2026-12-21T11:07:51Z",
+      "url": "https://github.com/obra/superpowers/pull/2414"
     },
     {
       "kind": "issue",
@@ -977,8 +976,8 @@
       "labels": [],
       "number": 2817,
       "state": "open",
-      "title": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered",
-      "updated_at": "2026-12-18T16:42:33Z",
+      "title": "Flowcharts in skill supporting files are skipped during rendering",
+      "updated_at": "2026-12-22T06:40:26Z",
       "url": "https://github.com/obra/superpowers/issues/2817"
     },
     {
@@ -989,6 +988,15 @@
       "title": "fix(hermes): re-inject bootstrap after context compaction drops marker",
       "updated_at": "2026-12-19T11:07:37Z",
       "url": "https://github.com/obra/superpowers/pull/2819"
+    },
+    {
+      "kind": "issue",
+      "labels": [],
+      "number": 2821,
+      "state": "open",
+      "title": "subagent-driven-development: every dispatch names a model, so a configured CLAUDE_CODE_SUBAGENT_MODEL=sonnet never applies and \"standard\"-tier implementers ran on Opus overnight (Claude Code)",
+      "updated_at": "2026-12-21T11:50:09Z",
+      "url": "https://github.com/obra/superpowers/issues/2821"
     }
   ],
   "schema_version": 1,
