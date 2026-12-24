@@ -224,6 +224,32 @@
       "url": "https://github.com/obra/superpowers/pull/2263"
     },
     {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2282,
+      "state": "open",
+      "title": "subagent-driven-development: implementer dispatches are gated on nothing — briefs get referenced unwritten and todo state never updates",
+      "updated_at": "2026-12-24T00:56:50Z",
+      "url": "https://github.com/obra/superpowers/issues/2282"
+    },
+    {
+      "kind": "issue",
+      "labels": [
+        "bug",
+        "issue-template-rules-ignored",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2293,
+      "state": "open",
+      "title": "subagent-driven-development: the ledger records no in-flight task, so an outage mid-task re-dispatches work that is already committed",
+      "updated_at": "2026-12-24T00:56:51Z",
+      "url": "https://github.com/obra/superpowers/issues/2293"
+    },
+    {
       "kind": "pull_request",
       "labels": [
         "enhancement",
@@ -347,7 +373,7 @@
       "number": 2398,
       "state": "open",
       "title": "Master tracking ticket for configurability",
-      "updated_at": "2026-12-22T18:58:18Z",
+      "updated_at": "2026-12-23T08:01:01Z",
       "url": "https://github.com/obra/superpowers/issues/2398"
     },
     {
@@ -513,86 +539,6 @@
       "url": "https://github.com/obra/superpowers/pull/2504"
     },
     {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "claude-code",
-        "hooks"
-      ],
-      "number": 2505,
-      "state": "open",
-      "title": "SessionStart hook never runs in Claude desktop SSH remote sessions; naming the hooks file in plugin.json fixes it",
-      "updated_at": "2026-12-09T20:51:05Z",
-      "url": "https://github.com/obra/superpowers/issues/2505"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "codex",
-        "skill:using-git-worktrees"
-      ],
-      "number": 2506,
-      "state": "open",
-      "title": "[Codex] using-git-worktrees is read, but design approval is used to skip worktree consent (v7.0.0)",
-      "updated_at": "2026-12-09T20:51:07Z",
-      "url": "https://github.com/obra/superpowers/issues/2506"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "opencode",
-        "skill:executing-plans",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2508,
-      "state": "open",
-      "title": "opencode permission handling for skill scripts",
-      "updated_at": "2026-12-09T20:51:09Z",
-      "url": "https://github.com/obra/superpowers/issues/2508"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "claude-code",
-        "skill:executing-plans"
-      ],
-      "number": 2510,
-      "state": "open",
-      "title": "executing-plans: agent changed an approved plan by a ledger \"Ruling:\" without asking, while CLAUDE.md said \"flag real problems and wait\", then claimed the phase done with verify lines unmet (Claude Code)",
-      "updated_at": "2026-12-09T20:51:11Z",
-      "url": "https://github.com/obra/superpowers/issues/2510"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "bug",
-        "codex",
-        "issue-template-rules-ignored",
-        "needs-repro-case"
-      ],
-      "number": 2559,
-      "state": "open",
-      "title": "ChatGPT marketplace import rejects .agents/plugins/marketplace.json source URL './' ",
-      "updated_at": "2026-12-09T20:51:13Z",
-      "url": "https://github.com/obra/superpowers/issues/2559"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "claude-code",
-        "enhancement",
-        "skill:brainstorming"
-      ],
-      "number": 2567,
-      "state": "open",
-      "title": "brainstorming: the Builder check has a fallback for \"no subagent tool\" but not for a harness that only allows spawning when the user asks",
-      "updated_at": "2026-12-09T20:51:15Z",
-      "url": "https://github.com/obra/superpowers/issues/2567"
-    },
-    {
       "kind": "pull_request",
       "labels": [
         "hermes",
@@ -603,21 +549,6 @@
       "title": "feat(hermes): re-inject bootstrap after compaction via post_compaction hook",
       "updated_at": "2026-12-20T11:07:24Z",
       "url": "https://github.com/obra/superpowers/pull/2586"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "issue-template-rules-ignored",
-        "needs-repro-case",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
-      ],
-      "number": 2587,
-      "state": "open",
-      "title": "writing-plans / subagent-driven-development: plans fix the type model task by task, so structural problems surface only at the broad review (Claude Code)",
-      "updated_at": "2026-12-09T20:51:19Z",
-      "url": "https://github.com/obra/superpowers/issues/2587"
     },
     {
       "kind": "pull_request",
@@ -663,33 +594,6 @@
       "title": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity)",
       "updated_at": "2026-12-17T17:47:55Z",
       "url": "https://github.com/obra/superpowers/issues/2638"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "skill:subagent-driven-development",
-        "skill:test-driven-development"
-      ],
-      "number": 2651,
-      "state": "open",
-      "title": "subagent-driven-development: task reviewer isn't told to flag a report with no RED evidence",
-      "updated_at": "2026-12-09T20:51:24Z",
-      "url": "https://github.com/obra/superpowers/issues/2651"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "issue-template-rules-ignored",
-        "new-harness",
-        "question"
-      ],
-      "number": 2682,
-      "state": "open",
-      "title": "Cline (VS Code extension): supported installation method / plans for support?",
-      "updated_at": "2026-12-09T20:51:28Z",
-      "url": "https://github.com/obra/superpowers/issues/2682"
     },
     {
       "kind": "issue",
@@ -862,7 +766,7 @@
       "number": 2771,
       "state": "open",
       "title": "writing-plans: Self-Review never asks the planner to run the check commands the plan names",
-      "updated_at": "2026-12-09T20:52:01Z",
+      "updated_at": "2026-12-23T08:51:22Z",
       "url": "https://github.com/obra/superpowers/issues/2771"
     },
     {
@@ -967,6 +871,51 @@
       "title": "subagent-driven-development: every dispatch names a model, so a configured CLAUDE_CODE_SUBAGENT_MODEL=sonnet never applies and \"standard\"-tier implementers ran on Opus overnight (Claude Code)",
       "updated_at": "2026-12-21T11:50:09Z",
       "url": "https://github.com/obra/superpowers/issues/2821"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2825,
+      "state": "open",
+      "title": "fix(hooks): invoke SessionStart wrapper through bash for paths with &",
+      "updated_at": "2026-12-23T12:19:09Z",
+      "url": "https://github.com/obra/superpowers/pull/2825"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2828,
+      "state": "open",
+      "title": "fix(writing-skills): render diagrams from supporting markdown files",
+      "updated_at": "2026-12-23T12:23:21Z",
+      "url": "https://github.com/obra/superpowers/pull/2828"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2830,
+      "state": "open",
+      "title": "fix(visual companion) https proxy",
+      "updated_at": "2026-12-23T18:27:51Z",
+      "url": "https://github.com/obra/superpowers/pull/2830"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2831,
+      "state": "open",
+      "title": "Add superpowers support for evals running as Autonomous jobs",
+      "updated_at": "2026-12-24T02:11:48Z",
+      "url": "https://github.com/obra/superpowers/pull/2831"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2832,
+      "state": "open",
+      "title": "fix(task-brief): keep level-1 Phase titles in plan preamble",
+      "updated_at": "2026-12-24T06:22:25Z",
+      "url": "https://github.com/obra/superpowers/pull/2832"
     }
   ],
   "schema_version": 1,
