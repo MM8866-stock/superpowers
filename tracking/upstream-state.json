@@ -373,7 +373,7 @@
       "number": 2398,
       "state": "open",
       "title": "Master tracking ticket for configurability",
-      "updated_at": "2026-12-23T08:01:01Z",
+      "updated_at": "2026-12-24T21:09:32Z",
       "url": "https://github.com/obra/superpowers/issues/2398"
     },
     {
@@ -623,31 +623,6 @@
       "kind": "issue",
       "labels": [
         "enhancement",
-        "skill:subagent-driven-development",
-        "skill:writing-plans"
-      ],
-      "number": 2688,
-      "state": "open",
-      "title": "writing-plans / task reviewer: plan text that fixes UI copy or behaviour is a claim against the spec, and the per-task review never checks it",
-      "updated_at": "2026-12-09T20:51:33Z",
-      "url": "https://github.com/obra/superpowers/issues/2688"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "skill:finishing-a-development-branch"
-      ],
-      "number": 2689,
-      "state": "open",
-      "title": "finishing-a-development-branch: a merge that changes package.json or adds a migration needs the install/migrate in the same block as the merge, before the merged-result test run",
-      "updated_at": "2026-12-09T20:51:35Z",
-      "url": "https://github.com/obra/superpowers/issues/2689"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
         "skill:dispatching-parallel-agents",
         "skill:subagent-driven-development"
       ],
@@ -755,6 +730,15 @@
       "title": "fix(writing-plans): blank line between paragraphs and bullet lists in plan template",
       "updated_at": "2026-12-09T20:54:16Z",
       "url": "https://github.com/obra/superpowers/pull/2769"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2770,
+      "state": "open",
+      "title": "fix(brainstorming): keep the companion's project files out of git",
+      "updated_at": "2026-12-24T08:08:42Z",
+      "url": "https://github.com/obra/superpowers/pull/2770"
     },
     {
       "kind": "issue",
@@ -916,6 +900,15 @@
       "title": "fix(task-brief): keep level-1 Phase titles in plan preamble",
       "updated_at": "2026-12-24T06:22:25Z",
       "url": "https://github.com/obra/superpowers/pull/2832"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2836,
+      "state": "open",
+      "title": "Respect configured subagent model in subagent-driven-development",
+      "updated_at": "2026-12-24T08:56:53Z",
+      "url": "https://github.com/obra/superpowers/pull/2836"
     }
   ],
   "schema_version": 1,
