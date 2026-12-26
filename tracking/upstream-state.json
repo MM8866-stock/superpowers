@@ -136,19 +136,6 @@
     {
       "kind": "pull_request",
       "labels": [
-        "bug",
-        "hermes",
-        "skill:using-superpowers"
-      ],
-      "number": 2162,
-      "state": "open",
-      "title": "fix(using-superpowers): correct Hermes tool mapping",
-      "updated_at": "2026-12-09T20:52:45Z",
-      "url": "https://github.com/obra/superpowers/pull/2162"
-    },
-    {
-      "kind": "pull_request",
-      "labels": [
         "no-obvious-human-review",
         "skill:test-driven-development"
       ],
@@ -373,7 +360,7 @@
       "number": 2398,
       "state": "open",
       "title": "Master tracking ticket for configurability",
-      "updated_at": "2026-12-24T21:09:32Z",
+      "updated_at": "2026-12-25T09:05:43Z",
       "url": "https://github.com/obra/superpowers/issues/2398"
     },
     {
@@ -618,19 +605,6 @@
       "title": "fix: emphasize invoking all applicable skills",
       "updated_at": "2026-12-09T20:53:53Z",
       "url": "https://github.com/obra/superpowers/pull/2684"
-    },
-    {
-      "kind": "issue",
-      "labels": [
-        "enhancement",
-        "skill:dispatching-parallel-agents",
-        "skill:subagent-driven-development"
-      ],
-      "number": 2691,
-      "state": "open",
-      "title": "dispatching-parallel-agents: a launch reported as rejected may already have run — inspect every workspace before reporting state or relaunching",
-      "updated_at": "2026-12-09T20:51:36Z",
-      "url": "https://github.com/obra/superpowers/issues/2691"
     },
     {
       "kind": "issue",
@@ -909,6 +883,15 @@
       "title": "Respect configured subagent model in subagent-driven-development",
       "updated_at": "2026-12-24T08:56:53Z",
       "url": "https://github.com/obra/superpowers/pull/2836"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2837,
+      "state": "open",
+      "title": "feat: add Maki harness support",
+      "updated_at": "2026-12-25T11:54:58Z",
+      "url": "https://github.com/obra/superpowers/pull/2837"
     }
   ],
   "schema_version": 1,
