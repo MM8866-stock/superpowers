@@ -609,6 +609,19 @@
     {
       "kind": "issue",
       "labels": [
+        "enhancement",
+        "skill:dispatching-parallel-agents",
+        "skill:subagent-driven-development"
+      ],
+      "number": 2691,
+      "state": "open",
+      "title": "dispatching-parallel-agents: a launch reported as rejected may already have run — inspect every workspace before reporting state or relaunching",
+      "updated_at": "2026-12-09T20:51:36Z",
+      "url": "https://github.com/obra/superpowers/issues/2691"
+    },
+    {
+      "kind": "issue",
+      "labels": [
         "bug",
         "opencode"
       ],
@@ -892,6 +905,15 @@
       "title": "feat: add Maki harness support",
       "updated_at": "2026-12-25T11:54:58Z",
       "url": "https://github.com/obra/superpowers/pull/2837"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2838,
+      "state": "open",
+      "title": "Speculative refactor: size the work first, load skills only when needed",
+      "updated_at": "2026-12-26T18:00:57Z",
+      "url": "https://github.com/obra/superpowers/pull/2838"
     }
   ],
   "schema_version": 1,
