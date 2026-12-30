@@ -917,6 +917,15 @@
       "title": "Speculative refactor: size the work first, load skills only when needed",
       "updated_at": "2026-12-26T18:00:57Z",
       "url": "https://github.com/obra/superpowers/pull/2838"
+    },
+    {
+      "kind": "pull_request",
+      "labels": [],
+      "number": 2843,
+      "state": "open",
+      "title": "Add relative skill paths in Pi bootstrap",
+      "updated_at": "2026-12-29T16:28:10Z",
+      "url": "https://github.com/obra/superpowers/pull/2843"
     }
   ],
   "schema_version": 1,
